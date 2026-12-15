@@ -10,7 +10,6 @@ WORK = os.path.join(HERE, "work")
 # Ordre = priorité : une terre revendiquée par deux régions va à la première qui la définit sans exclusion.
 R = [
     dict(tag="GMF", key="ours", cap=219, color=(205, 120, 90), gfx="eastern_european",
-         portrait="gfx/leaders/Europe/Portrait_Europe_Generic_3.dds",
          trigger="OR = { is_core_of = SOV is_core_of = TAN }",
          fr=("Commissariat Cosmique de l'Ours Apaisé", "le Commissariat Cosmique de l'Ours Apaisé", "ursin", "le Starets Cosmique",
              "toutes les terres soviétiques et Touva",
@@ -19,7 +18,6 @@ R = [
              "all Soviet lands and Tuva",
              "The Red Bear has been soothed with the pan flute. The Cosmic Starets, who walked all the way from Siberia, rules from Arkhangelsk to Vladivostok through the laying on of hands and the daily reading of Elvita's messages.")),
     dict(tag="GMA", key="albion", cap=126, color=(186, 160, 222), gfx="western_european",
-         portrait="gfx/leaders/Europe/Portrait_Europe_Generic_1.dds",
          trigger="is_on_continent = europe\n\tOR = { is_core_of = ENG is_core_of = IRE is_core_of = SCO is_core_of = WLS is_core_of = NIR }\n\tNOT = { gm_terre_ours = yes }",
          fr=("Commissariat Cosmique d'Albion", "le Commissariat Cosmique d'Albion", "albionnais", "l'Archidruide de Stonehenge",
              "les îles Britanniques",
@@ -28,7 +26,6 @@ R = [
              "the British Isles",
              "The druids always suspected it: Stonehenge was never a calendar, it is an antenna. It now picks up the Great Monarch's frequency, and the Archdruid rebroadcasts it every morning, between tea and meditation.")),
     dict(tag="GMC", key="hyperboree", cap=110, color=(165, 215, 228), gfx="western_european",
-         portrait="gfx/leaders/Europe/Portrait_Europe_Generic_2.dds",
          trigger="is_on_continent = europe\n\tOR = { is_core_of = NOR is_core_of = SWE is_core_of = FIN is_core_of = ICE is_core_of = DEN is_core_of = EST is_core_of = LAT is_core_of = LIT }\n\tNOT = { gm_terre_ours = yes }\n\tNOT = { gm_terre_albion = yes }",
          fr=("Commissariat Cosmique d'Hyperborée", "le Commissariat Cosmique d'Hyperborée", "hyperboréen", "le Grand Chaman des Aurores",
              "la Scandinavie, la Finlande, l'Islande et les pays baltes",
@@ -37,7 +34,6 @@ R = [
              "Scandinavia, Finland, Iceland and the Baltic states",
              "The Great Monarch always said so: the northern lights are messages addressed to him personally. The Great Shaman of the Auroras is tasked with reading them, translating them and sending them on to Paris by telepathy.")),
     dict(tag="GMD", key="atlantide", cap=41, color=(80, 168, 176), gfx="western_european",
-         portrait="gfx/leaders/Europe/portrait_europe_generic_4.dds",
          trigger="is_on_continent = europe\n\tOR = { is_core_of = SPR is_core_of = POR }\n\tNOT = { gm_terre_ours = yes }\n\tNOT = { gm_terre_albion = yes }\n\tNOT = { gm_terre_hyperboree = yes }",
          fr=("Commissariat Cosmique d'Atlantide", "le Commissariat Cosmique d'Atlantide", "atlante", "Poséidon de Cadix",
              "la péninsule Ibérique",
@@ -46,7 +42,6 @@ R = [
              "the Iberian Peninsula",
              "Atlantis never sank: it was waiting for the Great Monarch's return. Poseidon of Cádiz now rules the peninsula from a throne of seashells, and the siesta has been renamed “Atlantean meditation”.")),
     dict(tag="GME", key="neo_rome", cap=2, color=(212, 150, 150), gfx="western_european",
-         portrait="gfx/leaders/Europe/portrait_europe_generic_5.dds",
          trigger="is_on_continent = europe\n\tOR = { is_core_of = ITA is_core_of = GRE is_core_of = YUG is_core_of = ALB is_core_of = BUL is_core_of = ROM is_core_of = SER is_core_of = CRO is_core_of = SLV is_core_of = BOS is_core_of = MNT is_core_of = MAC }\n\tNOT = { gm_terre_ours = yes }\n\tNOT = { gm_terre_albion = yes }\n\tNOT = { gm_terre_hyperboree = yes }\n\tNOT = { gm_terre_atlantide = yes }",
          fr=("Commissariat Cosmique de la Nouvelle Rome", "le Commissariat Cosmique de la Nouvelle Rome", "néo-romain", "le Pontife des Étoiles",
              "l'Italie et les Balkans",
@@ -55,7 +50,6 @@ R = [
              "Italy and the Balkans",
              "Rome had its Caesars, then its popes. It now has its Pontiff of the Stars, who blesses the crowd from the balcony every Sunday and announces the next coming of the golden vessel.")),
     dict(tag="GMI", key="agartha", cap=757, color=(232, 160, 60), gfx="asian",
-         portrait="gfx/leaders/Asia/Portrait_Asia_Generic_2.dds",
          trigger="OR = { is_core_of = RAJ is_core_of = TIB is_core_of = NEP is_core_of = BHU is_core_of = AFG is_core_of = PAK is_core_of = BAN }\n\tNOT = { gm_terre_ours = yes }",
          fr=("Commissariat Cosmique d'Agartha", "le Commissariat Cosmique d'Agartha", "agarthien", "le Roi du Monde",
              "l'Inde, l'Himalaya et l'Afghanistan",
@@ -64,7 +58,6 @@ R = [
              "India, the Himalayas and Afghanistan",
              "Beneath the Himalayas lies the entrance to the underground kingdom of Agartha, whose hidden ruler, the King of the World, was waiting for a sign. The Great Monarch sent it. He answered by telepathy, accepting the job.")),
     dict(tag="GMG", key="pyramides", cap=907, color=(226, 200, 112), gfx="middle_eastern",
-         portrait="gfx/leaders/SYR/Portrait_Arabia_Generic_1.dds",
          trigger="OR = { is_on_continent = middle_east is_core_of = TUR is_core_of = EGY }\n\tNOT = { gm_terre_ours = yes }\n\tNOT = { gm_terre_agartha = yes }",
          fr=("Commissariat Cosmique des Pyramides", "le Commissariat Cosmique des Pyramides", "pyramidal", "le Pharaon d'Orion",
              "l'Égypte, la Turquie et le Moyen-Orient",
@@ -73,7 +66,6 @@ R = [
              "Egypt, Turkey and the Middle East",
              "The Great Monarch has revealed it: the pyramids of Giza are aligned with Orion's belt because he had them built that way, in a previous life. The Pharaoh of Orion rules in his name, from the Bosphorus to the Persian Gulf.")),
     dict(tag="GMB", key="germanie", cap=64, color=(196, 178, 118), gfx="western_european",
-         portrait="gfx/leaders/Europe/portrait_europe_generic_6.dds",
          trigger="is_on_continent = europe\n\tNOT = { gm_terre_ours = yes }\n\tNOT = { gm_terre_albion = yes }\n\tNOT = { gm_terre_hyperboree = yes }\n\tNOT = { gm_terre_atlantide = yes }\n\tNOT = { gm_terre_neo_rome = yes }\n\tNOT = { gm_terre_pyramides = yes }",
          fr=("Commissariat Cosmique de Germanie", "le Commissariat Cosmique de Germanie", "germanique", "Frère Siegfried de l'Arc-en-Ciel",
              "le reste de l'Europe : Allemagne, Autriche, Pologne, Benelux, Suisse, Tchécoslovaquie, Hongrie...",
@@ -82,7 +74,6 @@ R = [
              "the rest of Europe: Germany, Austria, Poland, the Low Countries, Switzerland, Czechoslovakia, Hungary...",
              "From the Baltic to the Alps, cosmic meditation is now compulsory, at a fixed hour, and practised with a punctuality that moves the Great Monarch to tears. Brother Siegfried of the Rainbow sees to it, in sandals.")),
     dict(tag="GMJ", key="dragon", cap=608, color=(200, 84, 92), gfx="asian",
-         portrait="gfx/leaders/Asia/Portrait_Asia_Generic_1.dds",
          trigger="OR = { is_core_of = CHI is_core_of = PRC is_core_of = MAN is_core_of = MEN is_core_of = GXC is_core_of = SHX is_core_of = XSM is_core_of = YUN is_core_of = SIK is_core_of = MON }\n\tNOT = { gm_terre_ours = yes }\n\tNOT = { gm_terre_agartha = yes }",
          fr=("Commissariat Cosmique du Dragon de Lumière", "le Commissariat Cosmique du Dragon de Lumière", "draconien", "l'Empereur de Jade Cosmique",
              "la Chine et la Mongolie",
@@ -91,7 +82,6 @@ R = [
              "China and Mongolia",
              "The Jade Emperor has left the heavens to return to active duty. He rules the Middle Kingdom in the Great Monarch's name and has had every gong in the country replaced with a pan flute.")),
     dict(tag="GMH", key="toubab", cap=272, color=(176, 124, 72), gfx="african",
-         portrait="gfx/leaders/Africa/Portrait_Africa_Generic_1.dds",
          trigger="is_on_continent = africa\n\tNOT = { gm_terre_pyramides = yes }",
          fr=("Commissariat Cosmique de Toubab Dialaw", "le Commissariat Cosmique de Toubab Dialaw", "dialawien", "le Messager de Toubab Dialaw",
              "l'Afrique, hors Égypte",
@@ -100,7 +90,6 @@ R = [
              "Africa, except Egypt",
              "It was in Toubab Dialaw, facing the ocean, that the Great Monarch meditated for years. The Messenger of Toubab Dialaw now carries his word across the whole continent, from Algiers to the Cape, to the rhythm of drums and pan flute.")),
     dict(tag="GMK", key="mu", cap=282, color=(98, 140, 204), gfx="asian",
-         portrait="gfx/leaders/Asia/Portrait_Asia_Generic_3.dds",
          trigger="OR = { is_on_continent = asia is_on_continent = australia }\n\tNOT = { gm_terre_ours = yes }\n\tNOT = { gm_terre_agartha = yes }\n\tNOT = { gm_terre_dragon = yes }\n\tNOT = { gm_terre_pyramides = yes }",
          fr=("Commissariat Cosmique de Mu", "le Commissariat Cosmique de Mu", "muvien", "le Gardien du Continent Perdu",
              "le Japon, la Corée, l'Asie du Sud-Est et l'Océanie",
@@ -109,7 +98,6 @@ R = [
              "Japan, Korea, Southeast Asia and Oceania",
              "The lost continent of Mu is resurfacing, administratively at least. Its Keeper rules the Pacific archipelagos from a sunken temple, and only receives visitors at low tide.")),
     dict(tag="GML", key="roswell", cap=376, color=(140, 200, 130), gfx="western_european",
-         portrait="gfx/leaders/Europe/Portrait_Europe_Generic_2.dds",
          trigger="is_on_continent = north_america",
          fr=("Commissariat Cosmique de Roswell", "le Commissariat Cosmique de Roswell", "roswellien", "le Petit Homme Gris",
              "l'Amérique du Nord, l'Amérique centrale et les Caraïbes",
@@ -118,7 +106,6 @@ R = [
              "North America, Central America and the Caribbean",
              "Washington always denied it, but the Great Monarch knew: the Little Grey Men of New Mexico were awaiting orders. They have received them. One of them now rules the New World, in a three-piece suit and dark glasses.")),
     dict(tag="GMM", key="nazca", cap=303, color=(186, 128, 200), gfx="southamerican",
-         portrait="gfx/leaders/South America/Portrait_South_America_Generic_1.dds",
          trigger="is_on_continent = south_america",
          fr=("Commissariat Cosmique de Nazca", "le Commissariat Cosmique de Nazca", "nazquéen", "le Colibri de Nazca",
              "l'Amérique du Sud",
@@ -183,7 +170,7 @@ for r in R:
 		name = {r["tag"]}_gouverneur
 		portraits = {{
 			civilian = {{
-				large = "{r["portrait"]}"
+				large = "gfx/leaders/GM/Portrait_{r["tag"]}.dds"
 			}}
 		}}
 		country_leader = {{

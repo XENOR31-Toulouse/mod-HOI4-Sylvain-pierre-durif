@@ -3,7 +3,7 @@ characters = {
 		name = GMF_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/Portrait_Europe_Generic_3.dds"
+				large = "gfx/leaders/GM/Portrait_GMF.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +17,7 @@ characters = {
 		name = GMA_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+				large = "gfx/leaders/GM/Portrait_GMA.dds"
 			}
 		}
 		country_leader = {
@@ -31,7 +31,7 @@ characters = {
 		name = GMC_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/Portrait_Europe_Generic_2.dds"
+				large = "gfx/leaders/GM/Portrait_GMC.dds"
 			}
 		}
 		country_leader = {
@@ -45,7 +45,7 @@ characters = {
 		name = GMD_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/portrait_europe_generic_4.dds"
+				large = "gfx/leaders/GM/Portrait_GMD.dds"
 			}
 		}
 		country_leader = {
@@ -59,7 +59,7 @@ characters = {
 		name = GME_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/portrait_europe_generic_5.dds"
+				large = "gfx/leaders/GM/Portrait_GME.dds"
 			}
 		}
 		country_leader = {
@@ -73,7 +73,7 @@ characters = {
 		name = GMI_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Asia/Portrait_Asia_Generic_2.dds"
+				large = "gfx/leaders/GM/Portrait_GMI.dds"
 			}
 		}
 		country_leader = {
@@ -87,7 +87,7 @@ characters = {
 		name = GMG_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/SYR/Portrait_Arabia_Generic_1.dds"
+				large = "gfx/leaders/GM/Portrait_GMG.dds"
 			}
 		}
 		country_leader = {
@@ -101,7 +101,7 @@ characters = {
 		name = GMB_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/portrait_europe_generic_6.dds"
+				large = "gfx/leaders/GM/Portrait_GMB.dds"
 			}
 		}
 		country_leader = {
@@ -115,7 +115,7 @@ characters = {
 		name = GMJ_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Asia/Portrait_Asia_Generic_1.dds"
+				large = "gfx/leaders/GM/Portrait_GMJ.dds"
 			}
 		}
 		country_leader = {
@@ -129,7 +129,7 @@ characters = {
 		name = GMH_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Africa/Portrait_Africa_Generic_1.dds"
+				large = "gfx/leaders/GM/Portrait_GMH.dds"
 			}
 		}
 		country_leader = {
@@ -143,7 +143,7 @@ characters = {
 		name = GMK_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Asia/Portrait_Asia_Generic_3.dds"
+				large = "gfx/leaders/GM/Portrait_GMK.dds"
 			}
 		}
 		country_leader = {
@@ -157,7 +157,7 @@ characters = {
 		name = GML_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/Portrait_Europe_Generic_2.dds"
+				large = "gfx/leaders/GM/Portrait_GML.dds"
 			}
 		}
 		country_leader = {
@@ -171,7 +171,7 @@ characters = {
 		name = GMM_gouverneur
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/South America/Portrait_South_America_Generic_1.dds"
+				large = "gfx/leaders/GM/Portrait_GMM.dds"
 			}
 		}
 		country_leader = {

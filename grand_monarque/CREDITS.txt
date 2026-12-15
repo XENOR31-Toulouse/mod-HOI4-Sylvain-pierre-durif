@@ -43,3 +43,22 @@ Les icônes de focus sont des œuvres dérivées de ces photos, partagées sous 
 The focus icons are derivative works of these photos, shared under the same licences.
 
 Modèle 3D : Blender ; export PDX : io_pdx_mesh par ross-g (GPL-3.0), https://github.com/ross-g/io_pdx_mesh
+
+Photos Wikimedia Commons utilisées pour les portraits des gouverneurs des Commissariats Cosmiques (fichier | auteur | licence | page | portrait)
+
+Druïde Druïde, of Menschen-offer in de Bosschen (titel op object), RP-P-OB-77.824.jpg | Rijksmuseum | CC0 | https://commons.wikimedia.org/wiki/File:Dru%C3%AFde_Dru%C3%AFde,_of_Menschen-offer_in_de_Bosschen_(titel_op_object),_RP-P-OB-77.824.jpg | portrait GMA
+Garden gnome on a motorcycle.jpg | Rocketknight | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Garden_gnome_on_a_motorcycle.jpg | portrait GMB
+Domesticated reindeer bull - Ida Brennodden.jpg | Ida Brennodden | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Domesticated_reindeer_bull_-_Ida_Brennodden.jpg | portrait GMC
+Kuks, socha nad schody.jpg | Dezidor | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Kuks,_socha_nad_schody.jpg | portrait GMD
+Petrovskij Mykolayiv 02.JPG | Yara shark | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Petrovskij_Mykolayiv_02.JPG | portrait GME
+Niedzwiedź brunatny 02.jpg | Aneta p | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Niedzwied%C5%BA_brunatny_02.jpg | portrait GMF
+SPH Slavir Fidel (14191446734).jpg | Nickolas Titkov from Moscow, Russian Federation | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:SPH_Slavir_Fidel_(14191446734).jpg | portrait GMG
+Crested Crane - 54920235436.jpg | Rod Waddington | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Crested_Crane_-_54920235436.jpg | portrait GMH
+Yaks au SIA.jpg | Thomon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yaks_au_SIA.jpg | portrait GMI
+A Happy Panda.jpg | Ashley98lee | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_Happy_Panda.jpg | portrait GMJ
+Moai at Hanga Kioe.JPG | Koppas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Moai_at_Hanga_Kioe.JPG | portrait GMK
+Roswell, New Mexico, USA (47828396642) (cropped).jpg | Jirka Matousek from Brussels Taipei Hong Kong Singapore | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Roswell,_New_Mexico,_USA_(47828396642)_(cropped).jpg | portrait GML
+Ensifera ensifera (Pico de sable) (14182493830).jpg | Alejandro Bayer Tamayo from Armenia, Colombia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Ensifera_ensifera_(Pico_de_sable)_(14182493830).jpg | portrait GMM
+
+Les portraits des gouverneurs sont des œuvres dérivées de ces photos, partagées sous les mêmes licences.
+The governor portraits are derivative works of these photos, shared under the same licences.
