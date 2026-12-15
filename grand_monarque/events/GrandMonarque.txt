@@ -1,0 +1,337 @@
+add_namespace = grand_monarque
+
+# Le Christ Cosmique descend du vaisseau doré (début de partie)
+country_event = {
+	id = grand_monarque.1
+	title = grand_monarque.1.t
+	desc = grand_monarque.1.d
+	picture = GFX_report_event_royal_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.1.a
+		# règle de jeu « Le Grand Monarque » : par défaut, l'IA refuse
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				NOT = { has_game_rule = { rule = gm_grand_monarque option = GM_TOUJOURS } }
+			}
+		}
+		recruit_character = FRA_sylvain_durif
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		set_popularities = {
+			neutrality = 70
+			democratic = 15
+			fascism = 8
+			communism = 7
+		}
+		set_party_name = {
+			ideology = neutrality
+			long_name = FRA_gm_party_long
+			name = FRA_gm_party
+		}
+		promote_character = FRA_sylvain_durif
+		add_ideas = gm_aura_cosmique
+		add_political_power = 300
+		set_country_flag = gm_monarque_au_pouvoir
+		set_power_balance = { id = gm_balance_cosmique set_default = yes }
+		set_variable = { gm_energie = 20 }
+		custom_effect_tooltip = gm_mecanique_tt
+		load_focus_tree = { tree = grand_monarque_focus keep_completed = no }
+		custom_effect_tooltip = gm_designs_lumiere_tt
+		hidden_effect = {
+			gm_creer_designs_lumiere = yes
+			news_event = { id = grand_monarque.2 days = 1 }
+			every_other_country = {
+				limit = { exists = yes is_major = yes }
+				country_event = { id = grand_monarque.20 days = 5 }
+			}
+		}
+	}
+
+	option = {
+		name = grand_monarque.1.b
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 0
+				has_game_rule = { rule = gm_grand_monarque option = GM_TOUJOURS }
+			}
+		}
+	}
+}
+
+# News : la France sous le charme cosmique
+news_event = {
+	id = grand_monarque.2
+	title = grand_monarque.2.t
+	desc = grand_monarque.2.d
+	picture = GFX_news_event_journalists_speech
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.2.a
+		trigger = { NOT = { tag = FRA } }
+	}
+	option = {
+		name = grand_monarque.2.b
+		trigger = { tag = FRA }
+	}
+}
+
+# L'apparition de Serres
+country_event = {
+	id = grand_monarque.3
+	title = grand_monarque.3.t
+	desc = grand_monarque.3.d
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.3.a
+		add_stability = 0.25
+	}
+	option = {
+		name = grand_monarque.3.b
+		add_war_support = 0.25
+	}
+}
+
+# Le vaisseau doré de 300 mètres
+country_event = {
+	id = grand_monarque.4
+	title = grand_monarque.4.t
+	desc = grand_monarque.4.d
+	picture = GFX_report_event_soldiers_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.4.a
+		add_war_support = 0.25
+		air_experience = 200
+	}
+	option = {
+		name = grand_monarque.4.b
+		add_stability = 0.20
+	}
+}
+
+# Le grand entretien radiophonique
+country_event = {
+	id = grand_monarque.5
+	title = grand_monarque.5.t
+	desc = grand_monarque.5.d
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.5.a
+		add_stability = 0.10
+		add_political_power = 200
+		add_power_balance_value = { id = gm_balance_cosmique value = -0.25 tooltip_side = gm_bop_fou_rire }
+	}
+	option = {
+		name = grand_monarque.5.b
+		add_war_support = 0.10
+		add_manpower = 300000
+		add_power_balance_value = { id = gm_balance_cosmique value = 0.25 tooltip_side = gm_bop_ferveur }
+	}
+}
+
+# La fausse rumeur de mort (aléatoire)
+country_event = {
+	id = grand_monarque.6
+	title = grand_monarque.6.t
+	desc = grand_monarque.6.d
+	picture = GFX_report_event_journalists_speech
+
+	fire_only_once = yes
+
+	trigger = {
+		original_tag = FRA
+		has_country_flag = gm_monarque_au_pouvoir
+	}
+
+	mean_time_to_happen = {
+		days = 540
+	}
+
+	option = {
+		name = grand_monarque.6.a
+		add_stability = 0.15
+		add_political_power = 300
+	}
+}
+
+# La Paix dans le Monde est accomplie
+news_event = {
+	id = grand_monarque.7
+	title = grand_monarque.7.t
+	desc = grand_monarque.7.d
+	picture = GFX_news_event_germany_victory
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.7.a
+	}
+}
+
+# Prochaine étape : Aldébaran
+country_event = {
+	id = grand_monarque.8
+	title = grand_monarque.8.t
+	desc = grand_monarque.8.d
+	picture = GFX_report_event_royal_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.8.a
+		add_political_power = 5000
+		add_research_slot = 1
+	}
+}
+
+# Extrême gauche de la Balance : le pays entier est mort de rire
+country_event = {
+	id = grand_monarque.10
+	title = grand_monarque.10.t
+	desc = grand_monarque.10.d
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.10.a
+		add_political_power = 200
+	}
+	option = {
+		name = grand_monarque.10.b
+		add_power_balance_value = { id = gm_balance_cosmique value = 0.30 tooltip_side = gm_bop_ferveur }
+		add_political_power = -50
+	}
+}
+
+# Extrême droite de la Balance : la Ferveur Cosmique s'empare du pays
+country_event = {
+	id = grand_monarque.11
+	title = grand_monarque.11.t
+	desc = grand_monarque.11.d
+	picture = GFX_report_event_royal_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.11.a
+		add_to_variable = { gm_energie = 25 }
+		clamp_variable = { var = gm_energie min = 0 max = 100 }
+		custom_effect_tooltip = gm_energie_plus_25_tt
+	}
+}
+
+############################################################
+# Le monde réagit (FROM = la France)
+############################################################
+
+# Les grandes puissances découvrent le Grand Monarque
+country_event = {
+	id = grand_monarque.20
+	title = grand_monarque.20.t
+	desc = grand_monarque.20.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.20.a
+		ai_chance = { base = 50 }
+		add_opinion_modifier = { target = FROM modifier = gm_opinion_amuse }
+		FROM = { add_power_balance_value = { id = gm_balance_cosmique value = -0.03 tooltip_side = gm_bop_fou_rire } }
+	}
+	option = {
+		name = grand_monarque.20.b
+		ai_chance = { base = 50 }
+		add_opinion_modifier = { target = FROM modifier = gm_opinion_inquiet }
+		FROM = { add_power_balance_value = { id = gm_balance_cosmique value = 0.03 tooltip_side = gm_bop_ferveur } }
+	}
+}
+
+# Rome apprend qu'il y a un « dernier pape » à Paris
+country_event = {
+	id = grand_monarque.21
+	title = grand_monarque.21.t
+	desc = grand_monarque.21.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.21.a
+		ai_chance = { base = 60 }
+		add_stability = 0.05
+		add_opinion_modifier = { target = FROM modifier = gm_opinion_inquiet }
+		FROM = { add_power_balance_value = { id = gm_balance_cosmique value = 0.10 tooltip_side = gm_bop_ferveur } }
+	}
+	option = {
+		name = grand_monarque.21.b
+		ai_chance = { base = 40 }
+		add_political_power = 25
+		FROM = { add_power_balance_value = { id = gm_balance_cosmique value = -0.05 tooltip_side = gm_bop_fou_rire } }
+	}
+}
+
+# News : la France déclare la paix au monde
+news_event = {
+	id = grand_monarque.22
+	title = grand_monarque.22.t
+	desc = grand_monarque.22.d
+	picture = GFX_news_event_generic_sign_treaty1
+
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.22.a
+		trigger = { NOT = { tag = FRA } }
+	}
+	option = {
+		name = grand_monarque.22.b
+		trigger = { tag = FRA }
+	}
+}
+
+# Londres reçoit sa déclaration de paix
+country_event = {
+	id = grand_monarque.23
+	title = grand_monarque.23.t
+	desc = grand_monarque.23.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = grand_monarque.23.a
+		ai_chance = { base = 80 }
+		add_war_support = 0.10
+		add_opinion_modifier = { target = FROM modifier = gm_opinion_inquiet }
+	}
+	option = {
+		name = grand_monarque.23.b
+		ai_chance = { base = 20 }
+		add_stability = -0.05
+		add_opinion_modifier = { target = FROM modifier = gm_opinion_amuse }
+		FROM = { add_political_power = 50 }
+	}
+}

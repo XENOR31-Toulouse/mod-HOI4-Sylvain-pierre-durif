@@ -1,0 +1,12 @@
+opinion_modifiers = {
+	# Réactions des autres pays à l'arrivée du Grand Monarque
+	gm_opinion_amuse = {
+		value = 15
+		decay = 1
+	}
+
+	gm_opinion_inquiet = {
+		value = -20
+		decay = 1
+	}
+}

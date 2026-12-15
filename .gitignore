@@ -1,0 +1,13 @@
+# Fichiers de travail régénérables
+__pycache__/
+*.pyc
+node_modules/
+sources_icones/work/
+sources_icones/commissariats/work/
+sources_icones/photos/work/
+sources_icones/photos/dl/
+sources_icones/3d/work/
+sources_icones/steam/work/
+sources_icones/steam/images/tmp/
+bande_annonce/voix/Backups/
+*.log

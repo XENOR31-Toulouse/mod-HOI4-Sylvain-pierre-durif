@@ -1,0 +1,167 @@
+# Maillages des unités de Lumière (entités dans gm_unites_lumiere.asset).
+objectTypes = {
+	pdxmesh = {
+		name = "gm_char_leger_0_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_leger_0.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_leger_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_leger_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_leger_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_leger_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_leger_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_leger_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_moyen_0_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_moyen_0.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_moyen_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_moyen_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_moyen_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_moyen_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_moyen_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_moyen_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_moyen_4_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_moyen_4.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_lourd_0_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_lourd_0.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_lourd_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_lourd_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_lourd_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_lourd_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_lourd_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_lourd_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_char_lourd_4_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_char_lourd_4.mesh"
+	}
+	pdxmesh = {
+		name = "gm_chasseur_0_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_chasseur_0.mesh"
+	}
+	pdxmesh = {
+		name = "gm_chasseur_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_chasseur_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_chasseur_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_chasseur_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_chasseur_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_chasseur_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_chasseur_4_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_chasseur_4.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_0_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_0.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_4_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_4.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_lourd_0_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_lourd_0.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_lourd_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_lourd_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_lourd_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_lourd_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_lourd_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_lourd_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_bombardier_lourd_4_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_bombardier_lourd_4.mesh"
+	}
+	pdxmesh = {
+		name = "gm_cuirasse_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_cuirasse_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_cuirasse_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_cuirasse_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_cuirasse_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_cuirasse_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_cuirasse_4_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_cuirasse_4.mesh"
+	}
+	pdxmesh = {
+		name = "gm_cuirasse_5_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_cuirasse_5.mesh"
+	}
+	pdxmesh = {
+		name = "gm_croiseur_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_croiseur_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_croiseur_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_croiseur_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_croiseur_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_croiseur_3.mesh"
+	}
+	pdxmesh = {
+		name = "gm_croiseur_4_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_croiseur_4.mesh"
+	}
+	pdxmesh = {
+		name = "gm_porte_avions_1_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_porte_avions_1.mesh"
+	}
+	pdxmesh = {
+		name = "gm_porte_avions_2_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_porte_avions_2.mesh"
+	}
+	pdxmesh = {
+		name = "gm_porte_avions_3_mesh"
+		file = "gfx/models/units/gm_lumiere/gm_porte_avions_3.mesh"
+	}
+}

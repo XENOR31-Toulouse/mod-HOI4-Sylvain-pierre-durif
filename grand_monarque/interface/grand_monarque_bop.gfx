@@ -1,0 +1,10 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_bop_gm_fou_rire"
+		texturefile = "gfx/interface/bop/bop_gm_fou_rire.dds"
+	}
+	SpriteType = {
+		name = "GFX_bop_gm_ferveur"
+		texturefile = "gfx/interface/bop/bop_gm_ferveur.dds"
+	}
+}

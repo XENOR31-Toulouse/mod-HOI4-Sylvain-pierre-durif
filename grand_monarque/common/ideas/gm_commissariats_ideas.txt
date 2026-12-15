@@ -1,0 +1,15 @@
+ideas = {
+	country = {
+		# Donné à chaque Commissariat Cosmique à sa proclamation
+		gm_sous_la_lumiere = {
+			picture = generic_political_support
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.20
+				war_support_factor = 0.10
+				autonomy_gain_global_factor = -0.50
+			}
+		}
+	}
+}

@@ -1,0 +1,99 @@
+# Régions des Commissariats Cosmiques (portée : État). L'ordre des exclusions fixe la priorité
+# quand une terre est revendiquée par plusieurs régions.
+
+# Une terre que la France peut confier à un commissariat : contrôlée par elle, hors France,
+# et soit à elle, soit à un ennemi qui a capitulé.
+gm_terre_confiable = {
+	is_controlled_by = ROOT
+	NOT = { is_core_of = ROOT }
+	NOT = { AND = { is_owned_by = ROOT is_capital = yes } }
+	OR = {
+		is_owned_by = ROOT
+		OWNER = {
+			has_war_with = ROOT
+			has_capitulated = yes
+		}
+	}
+}
+
+gm_terre_ours = {
+	OR = { is_core_of = SOV is_core_of = TAN }
+}
+
+gm_terre_albion = {
+	is_on_continent = europe
+	OR = { is_core_of = ENG is_core_of = IRE is_core_of = SCO is_core_of = WLS is_core_of = NIR }
+	NOT = { gm_terre_ours = yes }
+}
+
+gm_terre_hyperboree = {
+	is_on_continent = europe
+	OR = { is_core_of = NOR is_core_of = SWE is_core_of = FIN is_core_of = ICE is_core_of = DEN is_core_of = EST is_core_of = LAT is_core_of = LIT }
+	NOT = { gm_terre_ours = yes }
+	NOT = { gm_terre_albion = yes }
+}
+
+gm_terre_atlantide = {
+	is_on_continent = europe
+	OR = { is_core_of = SPR is_core_of = POR }
+	NOT = { gm_terre_ours = yes }
+	NOT = { gm_terre_albion = yes }
+	NOT = { gm_terre_hyperboree = yes }
+}
+
+gm_terre_neo_rome = {
+	is_on_continent = europe
+	OR = { is_core_of = ITA is_core_of = GRE is_core_of = YUG is_core_of = ALB is_core_of = BUL is_core_of = ROM is_core_of = SER is_core_of = CRO is_core_of = SLV is_core_of = BOS is_core_of = MNT is_core_of = MAC }
+	NOT = { gm_terre_ours = yes }
+	NOT = { gm_terre_albion = yes }
+	NOT = { gm_terre_hyperboree = yes }
+	NOT = { gm_terre_atlantide = yes }
+}
+
+gm_terre_agartha = {
+	OR = { is_core_of = RAJ is_core_of = TIB is_core_of = NEP is_core_of = BHU is_core_of = AFG is_core_of = PAK is_core_of = BAN }
+	NOT = { gm_terre_ours = yes }
+}
+
+gm_terre_pyramides = {
+	OR = { is_on_continent = middle_east is_core_of = TUR is_core_of = EGY }
+	NOT = { gm_terre_ours = yes }
+	NOT = { gm_terre_agartha = yes }
+}
+
+gm_terre_germanie = {
+	is_on_continent = europe
+	NOT = { gm_terre_ours = yes }
+	NOT = { gm_terre_albion = yes }
+	NOT = { gm_terre_hyperboree = yes }
+	NOT = { gm_terre_atlantide = yes }
+	NOT = { gm_terre_neo_rome = yes }
+	NOT = { gm_terre_pyramides = yes }
+}
+
+gm_terre_dragon = {
+	OR = { is_core_of = CHI is_core_of = PRC is_core_of = MAN is_core_of = MEN is_core_of = GXC is_core_of = SHX is_core_of = XSM is_core_of = YUN is_core_of = SIK is_core_of = MON }
+	NOT = { gm_terre_ours = yes }
+	NOT = { gm_terre_agartha = yes }
+}
+
+gm_terre_toubab = {
+	is_on_continent = africa
+	NOT = { gm_terre_pyramides = yes }
+}
+
+gm_terre_mu = {
+	OR = { is_on_continent = asia is_on_continent = australia }
+	NOT = { gm_terre_ours = yes }
+	NOT = { gm_terre_agartha = yes }
+	NOT = { gm_terre_dragon = yes }
+	NOT = { gm_terre_pyramides = yes }
+}
+
+gm_terre_roswell = {
+	is_on_continent = north_america
+}
+
+gm_terre_nazca = {
+	is_on_continent = south_america
+}

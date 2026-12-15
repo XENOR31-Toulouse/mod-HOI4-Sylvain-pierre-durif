@@ -1,0 +1,12 @@
+sub_units = {
+	gm_vaisseau_dore = {
+		sprite = gm_vaisseau_dore
+		priority = 6
+		active = yes
+		type = fighter
+		need = { gm_vaisseau_dore_equipment = 1 }
+		categories = { category_fighter }
+		land_air_wing_size = 20
+		mega_carrier_air_wing_size = 10
+	}
+}

@@ -1,0 +1,33 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			FRA = {
+				if = {
+					limit = { NOT = { has_game_rule = { rule = gm_grand_monarque option = GM_JAMAIS } } }
+					country_event = { id = grand_monarque.1 days = 1 }
+				}
+			}
+		}
+	}
+
+	# Énergie Cosmique : +3 par semaine, +6 si le peuple y croit, +12 en Ferveur cosmique
+	on_weekly_FRA = {
+		effect = {
+			FRA = {
+				if = {
+					limit = { has_country_flag = gm_monarque_au_pouvoir }
+					add_to_variable = { gm_energie = 3 }
+					if = {
+						limit = { is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_croyance } }
+						add_to_variable = { gm_energie = 3 }
+					}
+					if = {
+						limit = { is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_ferveur_cosmique } }
+						add_to_variable = { gm_energie = 9 }
+					}
+					clamp_variable = { var = gm_energie min = 0 max = 100 }
+				}
+			}
+		}
+	}
+}

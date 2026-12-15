@@ -1,0 +1,87 @@
+[img]LIEN_BANDEAU_PRESENTATION[/img]
+
+[h1]Le Grand Monarque — La Paix Mondiale[/h1]
+
+[b]1936. Un vaisseau doré de trois cents mètres se pose au pied du pic de Bugarach. Un homme en descend en jouant de la flûte de pan : Sylvain Pierre Durif, Christ cosmique, Grand Monarque, dernier roi de France et dernier pape.[/b]
+
+Il vient apporter la paix. À la France d'abord, puis au monde entier. Puis au cosmos.
+
+Jouez la France : dès le premier jour, un événement vous propose d'accueillir le Grand Monarque. Acceptez, et la Troisième République laisse place au [b]Royaume Cosmique de France[/b], avec un arbre de focus complet, un drapeau unique, son propre portrait de dirigeant et une mécanique spéciale, comme dans un DLC.
+
+Une [b]règle de jeu[/b] décide qui peut l'accueillir : le joueur seulement (par défaut), l'IA aussi, ou personne.
+
+[i]Mod parodique et volontairement surpuissant. Les références s'inspirent des déclarations publiques et des interviews de Sylvain Durif. Traduit en français et en anglais.[/i]
+
+[img]LIEN_BANDEAU_MECANIQUES[/img]
+
+[h2]La Balance Cosmique[/h2]
+Les Français rient-ils du Grand Monarque, ou croient-ils en lui ? Une balance des pouvoirs à deux côtés :
+[list]
+[*][b]Le Fou Rire[/b] : du pouvoir politique et de la stabilité… mais plus personne ne veut partir au front pour un homme qui joue de la flûte de pan.
+[*][b]La Ferveur[/b] : du moral, des recrues, de l'attaque… au prix de la recherche et de la stabilité.
+[/list]
+Les focus, les décisions, les grands entretiens et les actualités Pathé font pencher la balance. Chaque côté a ses décisions : quand le pays rit, cabarets et produits dérivés font tourner les usines, mais plus personne ne s'engage.
+
+[h2]L'Énergie Cosmique[/h2]
+Une jauge de 0 à 100 qui se recharge chaque semaine, plus vite quand le peuple y croit. Elle paie les [b]Miracles[/b] : convoquer un vaisseau doré, provoquer une apparition mariale, un miracle industriel, un voyage astral vers Aldébaran, une hallucination collective chez l'ennemi, ou la soumission cosmique d'un pays déjà à genoux.
+
+[h2]Le monde réagit[/h2]
+Les grandes puissances, Rome et Londres répondent par événement : en rire ou s'inquiéter. Leurs choix font pencher votre Balance, et la croisade fait monter la tension mondiale.
+
+[img]LIEN_BANDEAU_FOCUS[/img]
+
+[h2]78 focus[/h2]
+Sept branches : [b]Politique[/b] (Elvita, la monarchie absolue de droit divin, les Cinquante Engagements, le Sacre de Reims), [b]Mystique[/b] (Aldébaran, l'apparition de Serres, Nostradamus, Merlin, la télépathie d'État, le réseau d'Agartha), [b]Industrie[/b] (la Cité de Lumière, Queyras, Toubab Dialaw), [b]Armée[/b] (l'Armée de Lumière, la flûte de pan de Bugarach, la déesse à quatre doigts du lac Titicaca, la garde de l'Homme Vert), [b]Gouvernement[/b] (le Conseil des Sages, le choix entre Monarchie Absolue et République Cosmique, les Ambassadeurs de Lumière, la Conférence de Paix de Bugarach), [b]Haut État-Major de la Paix[/b] (la Grande Armée de la Paix, la Garde du Grand Monarque, l'Escadre des Anges, la Flotte de la Paix) et [b]Conquête[/b] : la paix chez nos voisins, pour Albion, en Méditerranée, pour l'Ours Rouge, jusqu'au lac Titicaca, au Soleil Levant… puis [i]« Président de tous les pays sur Terre »[/i].
+
+La conquête se mérite : 50 d'Énergie Cosmique pour la lancer, et un peuple qui y croit pour la finir.
+
+Les icônes des cinq branches d'origine sont peintes à partir de vraies photos. Une décision « Apporter la paix » permet de déclarer la paix à n'importe quel pays.
+
+[img]LIEN_BANDEAU_VAISSEAU[/img]
+
+[h2]Le Vaisseau de la Vierge Marie[/h2]
+Une unité aérienne unique, avec son modèle 3D fait dans Blender : l'[b]Escadre dorée[/b]. 900 km/h, 5 000 km de portée, 250 d'attaque, 100 % de fiabilité. Débloquée par le focus « Les Vaisseaux Dorés ».
+
+[h2]Les designs de Lumière[/h2]
+Les chars, avions et navires français reçoivent leurs propres modèles 3D et icônes, blanc et or, frappés de la colombe.
+
+[h2]Compatibilité[/h2]
+[list]
+[*]HOI4 1.20, aucun DLC requis.
+[*]Ne modifie que la France : drapeau et nom de la France non alignée. Les autres pays reçoivent seulement quelques événements de réaction.
+[*]Règle de jeu « Le Grand Monarque » : par défaut, une France dirigée par l'IA reste en République.
+[*]Les sauvegardes en cours ne sont pas compatibles : commencez une nouvelle partie.
+[*]Probablement incompatible avec les mods qui refont l'arbre de focus français.
+[/list]
+
+[hr][/hr]
+
+[h1]The Great Monarch — World Peace[/h1]
+
+[b]1936. A golden ship three hundred metres long lands at the foot of the Pic de Bugarach. A man steps out playing the pan flute: Sylvain Pierre Durif, Cosmic Christ, Great Monarch, last king of France and last pope.[/b]
+
+He has come to bring peace. To France first, then to the whole world. Then to the cosmos.
+
+Play France: on day one, an event offers to welcome the Great Monarch. Accept, and the Third Republic becomes the [b]Cosmic Kingdom of France[/b], with a full focus tree, a unique flag, its own leader portrait and a DLC-style special mechanic. A [b]game rule[/b] decides who may welcome him: the player only (default), the AI too, or nobody.
+
+[i]A parody mod, deliberately overpowered. References are inspired by Sylvain Durif's public statements and interviews. French and English localisation.[/i]
+
+[list]
+[*][b]The Cosmic Balance[/b]: do the French laugh at him or believe in him? Laughter gives political power and stability; Fervour gives morale, manpower and attack, at the cost of research. Each side has its own decisions.
+[*][b]Cosmic Energy[/b] (0–100): recharges every week and pays for Miracles: summon a golden ship, a Marian apparition, an industrial miracle, an astral journey to Aldebaran, a collective hallucination…
+[*][b]The world reacts[/b]: the great powers, Rome and London answer by event, and their choices tip your Balance.
+[*][b]78 national focuses[/b] in seven branches (politics, mysticism, industry, army, government, high command, conquest), ending with "President of Every Country on Earth" and "… and in the Cosmos".
+[*][b]The Ship of the Virgin Mary[/b]: a unique air unit with its own 3D model.
+[*][b]Light designs[/b]: French tanks, planes and ships get their own white and gold 3D models and icons.
+[/list]
+HOI4 1.20, no DLC required. Only changes France; other countries just get a few reaction events. By default an AI-led France stays a Republic. Start a new game.
+
+[img]LIEN_BANDEAU_CREDITS[/img]
+
+[h2]Crédits / Credits[/h2]
+Icônes de focus peintes avec PhotoCraft à partir de photos de [url=https://commons.wikimedia.org]Wikimedia Commons[/url] / Focus icons painted from Wikimedia Commons photos by: ActuaLitté (CC BY-SA 2.0), Alberto-g-rovi (CC BY 3.0), Avikas721 (CC BY-SA 4.0), Bain News Service (domaine public), Carl-Magnus Helgegren (CC BY-SA 3.0), John Darkin / The Met (CC0), Didier Descouens (CC BY-SA 4.0), Esculapio (CC BY-SA 3.0), Gabriel from92 (CC0), Giles Laurent (CC BY-SA 4.0), Giuseppe Donatiello (CC0), Ianaré Sévi (CC BY-SA 3.0), Indies1 (CC BY 4.0), Jacques Niyigena (CC BY-SA 4.0), Jebulon (CC0), Kabkia (CC0), Maria Eklind (CC BY-SA 2.0), Markus Bärlocher (CC0), MathKnight et al. (CC BY-SA 4.0), Mummelgrummel (CC BY-SA 4.0), NASA (domaine public), Neven Krcmarek (CC BY 2.0), Rama (CC BY-SA 2.0 fr), Stefan Oemisch (CC BY-SA 4.0), W.carter (CC BY-SA 4.0), Wilfredo Rodríguez (CC0), dbmcc09 (CC BY 4.0), Wellcome Collection (CC BY 4.0), lumoplank (CC0), patano (CC BY-SA 3.0), Юрий Д.К. (CC BY 4.0).
+
+Les icônes sont des œuvres dérivées de ces photos et sont partagées sous les mêmes licences. Liste complète, photo par photo, dans le fichier CREDITS.txt du mod.
+The icons are derivative works of these photos and are shared under the same licences. Full photo-by-photo list in the mod's CREDITS.txt file.
+
+Modèle 3D fait avec Blender et exporté avec [url=https://github.com/ross-g/io_pdx_mesh]io_pdx_mesh[/url] (ross-g, GPL-3.0).

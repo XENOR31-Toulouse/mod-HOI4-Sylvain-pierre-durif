@@ -1,0 +1,1016 @@
+gm_commissariats_cosmiques = {
+
+	gm_commissariat_albion = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_albion = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMA }
+					GMA = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_albion = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMA } }
+				custom_effect_tooltip = gm_commissariat_albion_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_albion_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_albion = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMA
+				}
+				if = {
+					limit = { NOT = { GMA = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMA autonomy_state = autonomy_integrated_puppet }
+					GMA = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMA = {
+					if = {
+						limit = { 126 = { is_owned_by = GMA } }
+						set_capital = { state = 126 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMA } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_germanie = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_germanie = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMB }
+					GMB = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_germanie = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMB } }
+				custom_effect_tooltip = gm_commissariat_germanie_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_germanie_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_germanie = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMB
+				}
+				if = {
+					limit = { NOT = { GMB = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMB autonomy_state = autonomy_integrated_puppet }
+					GMB = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMB = {
+					if = {
+						limit = { 64 = { is_owned_by = GMB } }
+						set_capital = { state = 64 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMB } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_hyperboree = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_hyperboree = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMC }
+					GMC = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_hyperboree = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMC } }
+				custom_effect_tooltip = gm_commissariat_hyperboree_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_hyperboree_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_hyperboree = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMC
+				}
+				if = {
+					limit = { NOT = { GMC = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMC autonomy_state = autonomy_integrated_puppet }
+					GMC = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMC = {
+					if = {
+						limit = { 110 = { is_owned_by = GMC } }
+						set_capital = { state = 110 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMC } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_atlantide = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_atlantide = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMD }
+					GMD = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_atlantide = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMD } }
+				custom_effect_tooltip = gm_commissariat_atlantide_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_atlantide_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_atlantide = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMD
+				}
+				if = {
+					limit = { NOT = { GMD = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMD autonomy_state = autonomy_integrated_puppet }
+					GMD = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMD = {
+					if = {
+						limit = { 41 = { is_owned_by = GMD } }
+						set_capital = { state = 41 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMD } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_neo_rome = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_neo_rome = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GME }
+					GME = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_neo_rome = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GME } }
+				custom_effect_tooltip = gm_commissariat_neo_rome_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_neo_rome_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_neo_rome = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GME
+				}
+				if = {
+					limit = { NOT = { GME = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GME autonomy_state = autonomy_integrated_puppet }
+					GME = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GME = {
+					if = {
+						limit = { 2 = { is_owned_by = GME } }
+						set_capital = { state = 2 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GME } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_ours = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_ours = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMF }
+					GMF = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_ours = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMF } }
+				custom_effect_tooltip = gm_commissariat_ours_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_ours_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_ours = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMF
+				}
+				if = {
+					limit = { NOT = { GMF = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMF autonomy_state = autonomy_integrated_puppet }
+					GMF = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMF = {
+					if = {
+						limit = { 219 = { is_owned_by = GMF } }
+						set_capital = { state = 219 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMF } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_pyramides = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_pyramides = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMG }
+					GMG = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_pyramides = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMG } }
+				custom_effect_tooltip = gm_commissariat_pyramides_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_pyramides_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_pyramides = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMG
+				}
+				if = {
+					limit = { NOT = { GMG = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMG autonomy_state = autonomy_integrated_puppet }
+					GMG = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMG = {
+					if = {
+						limit = { 907 = { is_owned_by = GMG } }
+						set_capital = { state = 907 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMG } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_toubab = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_toubab = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMH }
+					GMH = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_toubab = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMH } }
+				custom_effect_tooltip = gm_commissariat_toubab_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_toubab_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_toubab = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMH
+				}
+				if = {
+					limit = { NOT = { GMH = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMH autonomy_state = autonomy_integrated_puppet }
+					GMH = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMH = {
+					if = {
+						limit = { 272 = { is_owned_by = GMH } }
+						set_capital = { state = 272 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMH } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_agartha = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_agartha = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMI }
+					GMI = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_agartha = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMI } }
+				custom_effect_tooltip = gm_commissariat_agartha_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_agartha_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_agartha = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMI
+				}
+				if = {
+					limit = { NOT = { GMI = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMI autonomy_state = autonomy_integrated_puppet }
+					GMI = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMI = {
+					if = {
+						limit = { 757 = { is_owned_by = GMI } }
+						set_capital = { state = 757 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMI } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_dragon = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_dragon = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMJ }
+					GMJ = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_dragon = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMJ } }
+				custom_effect_tooltip = gm_commissariat_dragon_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_dragon_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_dragon = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMJ
+				}
+				if = {
+					limit = { NOT = { GMJ = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMJ autonomy_state = autonomy_integrated_puppet }
+					GMJ = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMJ = {
+					if = {
+						limit = { 608 = { is_owned_by = GMJ } }
+						set_capital = { state = 608 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMJ } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_mu = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_mu = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMK }
+					GMK = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_mu = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMK } }
+				custom_effect_tooltip = gm_commissariat_mu_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_mu_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_mu = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMK
+				}
+				if = {
+					limit = { NOT = { GMK = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMK autonomy_state = autonomy_integrated_puppet }
+					GMK = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMK = {
+					if = {
+						limit = { 282 = { is_owned_by = GMK } }
+						set_capital = { state = 282 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMK } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_roswell = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_roswell = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GML }
+					GML = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_roswell = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GML } }
+				custom_effect_tooltip = gm_commissariat_roswell_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_roswell_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_roswell = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GML
+				}
+				if = {
+					limit = { NOT = { GML = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GML autonomy_state = autonomy_integrated_puppet }
+					GML = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GML = {
+					if = {
+						limit = { 376 = { is_owned_by = GML } }
+						set_capital = { state = 376 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GML } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+
+	gm_commissariat_nazca = {
+		icon = GFX_decision_generic_form_nation
+		allowed = { original_tag = FRA }
+
+		visible = { has_country_flag = gm_croisade_lancee }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_terres_requises_tt
+				any_controlled_state = {
+					gm_terre_nazca = yes
+					gm_terre_confiable = yes
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = gm_commissariat_soumis_tt
+				OR = {
+					NOT = { country_exists = GMM }
+					GMM = { is_subject_of = ROOT }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				gm_terre_nazca = yes
+				gm_terre_confiable = yes
+			}
+		}
+
+		cost = 25
+		days_re_enable = 7
+
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = GMM } }
+				custom_effect_tooltip = gm_commissariat_nazca_fonder_tt
+				add_to_variable = { gm_energie = 10 }
+				clamp_variable = { var = gm_energie min = 0 max = 100 }
+				custom_effect_tooltip = gm_energie_plus_10_tt
+			}
+			else = {
+				custom_effect_tooltip = gm_commissariat_nazca_agrandir_tt
+			}
+			hidden_effect = {
+				every_controlled_state = {
+					limit = {
+						gm_terre_nazca = yes
+						gm_terre_confiable = yes
+					}
+					transfer_state_to = GMM
+				}
+				if = {
+					limit = { NOT = { GMM = { is_subject_of = ROOT } } }
+					set_autonomy = { target = GMM autonomy_state = autonomy_integrated_puppet }
+					GMM = {
+						inherit_technology = ROOT
+						add_ideas = gm_sous_la_lumiere
+					}
+				}
+				GMM = {
+					if = {
+						limit = { 303 = { is_owned_by = GMM } }
+						set_capital = { state = 303 }
+					}
+					else_if = {
+						limit = { NOT = { capital_scope = { is_owned_by = GMM } } }
+						random_owned_state = {
+							PREV = { set_capital = { state = PREV } }
+						}
+					}
+				}
+			}
+		}
+
+		ai_will_do = { base = 15 }
+	}
+}

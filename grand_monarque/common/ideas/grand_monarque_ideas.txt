@@ -1,0 +1,876 @@
+ideas = {
+	country = {
+
+		gm_aura_cosmique = {
+			picture = generic_political_support
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				power_balance_weekly = -0.01
+				political_power_gain = 1.5
+				stability_factor = 0.30
+				war_support_factor = 0.20
+				research_speed_factor = 0.15
+			}
+		}
+
+		gm_aura_cosmique_2 = {
+			picture = generic_political_support
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				power_balance_weekly = -0.01
+				political_power_gain = 4
+				stability_factor = 0.50
+				war_support_factor = 0.50
+				research_speed_factor = 0.30
+				production_factory_max_efficiency_factor = 0.25
+				command_power_gain = 1
+			}
+		}
+
+		# Donnée 90 jours par la décision « Tournée des cabarets » (côté Fou Rire)
+		gm_bonne_humeur_nationale = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.10
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.10
+			}
+		}
+
+		gm_dernier_pape_idea = {
+			picture = generic_constitutional_guarantees
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.50
+				stability_factor = 0.25
+				compliance_growth = 0.50
+				resistance_growth = -0.50
+			}
+		}
+
+		gm_precognition = {
+			picture = generic_air_research
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				planning_speed = 1.0
+				max_planning = 0.50
+				research_speed_factor = 0.25
+				army_defence_factor = 0.15
+			}
+		}
+
+		gm_telepathie_idea = {
+			picture = generic_secret_police
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 1
+				decryption_factor = 1.0
+				encryption_factor = 1.0
+			}
+		}
+
+		gm_tunnels_agartha = {
+			picture = generic_build_infrastructure
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.30
+				attrition = -0.50
+				supply_consumption_factor = -0.50
+				local_resources_factor = 1.0
+			}
+		}
+
+		gm_armee_de_la_paix_idea = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 1.0
+				army_org_factor = 0.30
+				experience_gain_army_factor = 1.0
+				land_reinforce_rate = 0.05
+			}
+		}
+
+		gm_flute_de_pan_idea = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.50
+				army_attack_factor = 0.25
+				war_support_factor = 0.20
+			}
+		}
+
+		gm_flotte_doree = {
+			picture = generic_air_research
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_superiority_efficiency = 0.50
+				air_attack_factor = 0.30
+				air_defence_factor = 0.30
+				air_agility_factor = 0.30
+			}
+		}
+
+		gm_benediction_des_eaux = {
+			picture = generic_sea_focused_navy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_damage_factor = 0.30
+				naval_defense_factor = 0.30
+			}
+		}
+
+		gm_mobilisation_sacree_idea = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.50
+				production_speed_buildings_factor = 1.0
+				production_factory_max_efficiency_factor = 0.30
+				production_factory_start_efficiency_factor = 0.30
+				global_building_slots_factor = 1.0
+				consumer_goods_factor = -0.30
+			}
+		}
+
+		gm_croisade_pour_la_paix = {
+			picture = generic_war_preparation
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				justify_war_goal_time = -0.90
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+				non_core_manpower = 0.50
+				compliance_growth = 1.0
+				resistance_growth = -0.90
+			}
+		}
+
+		gm_paix_eternelle = {
+			picture = generic_victors_of_ww1
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 5
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+				surrender_limit = 0.50
+				compliance_growth = 1.0
+				research_speed_factor = 0.50
+			}
+		}
+	
+
+		gm_administration_lumiere = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.25
+				political_advisor_cost_factor = -0.50
+				stability_factor = 0.10
+			}
+		}
+
+		gm_monarchie_absolue_idea = {
+			picture = generic_constitutional_guarantees
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.5
+				stability_factor = 0.15
+				war_support_factor = 0.10
+				command_power_gain = 0.5
+			}
+		}
+
+		gm_republique_cosmique_idea = {
+			picture = generic_democratic_drift_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				research_speed_factor = 0.10
+				consumer_goods_factor = -0.05
+				monthly_population = 0.20
+			}
+		}
+
+		gm_gouvernement_planetaire_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 1
+				stability_factor = 0.20
+				war_support_factor = 0.15
+				justify_war_goal_time = -0.30
+				research_speed_factor = 0.05
+			}
+		}
+
+		gm_diplomatie_lumiere = {
+			picture = generic_flexible_foreign_policy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				improve_relations_maintain_cost_factor = -0.50
+				trade_opinion_factor = 0.50
+				opinion_gain_monthly_factor = 0.50
+				guarantee_tension = -0.50
+			}
+		}
+
+		gm_conference_paix_idea = {
+			picture = generic_flexible_foreign_policy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				justify_war_goal_time = -0.50
+				generate_wargoal_tension = -0.50
+				autonomy_manpower_share = 0.25
+				subjects_autonomy_gain = -0.50
+			}
+		}
+
+		gm_ecole_guerre_idea = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.75
+				army_leader_start_level = 3
+				training_time_army_factor = -0.30
+				planning_speed = 0.50
+				max_planning = 0.30
+			}
+		}
+
+		gm_divisions_paix_idea = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+				army_morale_factor = 0.50
+				army_org_factor = 0.30
+				breakthrough_factor = 0.30
+			}
+		}
+
+		gm_ciel_paix_idea = {
+			picture = generic_air_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_superiority_efficiency = 0.50
+				air_mission_efficiency = 0.50
+				air_attack_factor = 0.50
+				air_defence_factor = 0.50
+				air_ace_generation_chance_factor = 1.0
+				air_training_xp_gain_factor = 1.0
+			}
+		}
+
+		gm_maitre_oceans_idea = {
+			picture = generic_navy_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				navy_org_factor = 0.30
+				naval_damage_factor = 0.50
+				naval_defense_factor = 0.50
+				naval_speed_factor = 0.30
+				positioning = 0.50
+				screening_efficiency = 0.50
+				production_speed_dockyard_factor = 0.30
+			}
+		}
+	
+
+		# Esprits donnés par chaque focus
+		gm_etat_major_esprit = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				command_power_gain = 1
+				max_command_power = 100
+				experience_gain_army_factor = 0.50
+				experience_gain_air_factor = 0.50
+				experience_gain_navy_factor = 0.50
+				initiative_factor = 0.25
+			}
+		}
+		gm_grande_armee_esprit = {
+			picture = generic_reserve_divisions
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.40
+				army_defence_factor = 0.40
+				army_org_factor = 0.20
+				conscription = 0.03
+				land_reinforce_rate = 0.10
+			}
+		}
+		gm_fusils_benits_esprit = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_infantry_attack_factor = 0.75
+				army_infantry_defence_factor = 0.75
+				army_morale_factor = 0.25
+				equipment_capture_factor = 0.50
+			}
+		}
+		gm_artillerie_celeste_esprit = {
+			picture = generic_artillery_regiments
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.75
+				army_artillery_defence_factor = 0.50
+				breakthrough_factor = 0.40
+				max_planning = 0.30
+			}
+		}
+		gm_chars_lumiere_esprit = {
+			picture = generic_armor
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.75
+				army_armor_defence_factor = 0.75
+				army_armor_speed_factor = 0.30
+				army_speed_factor = 0.20
+				army_fuel_consumption_factor = -0.30
+			}
+		}
+		gm_ligne_paix_esprit = {
+			picture = generic_fortify_the_borders
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.50
+				army_core_defence_factor = 0.50
+				max_dig_in = 10
+				dig_in_speed_factor = 1.0
+				production_speed_bunker_factor = 1.0
+			}
+		}
+		gm_anges_parachutistes_esprit = {
+			picture = generic_aircraft_support
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 1.0
+				special_forces_attack_factor = 0.75
+				special_forces_defence_factor = 0.75
+				paradrop_organization_factor = 0.75
+				land_night_attack = 0.50
+			}
+		}
+		gm_garde_monarque_esprit = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.50
+				army_defence_factor = 0.50
+				army_core_attack_factor = 0.50
+				terrain_penalty_reduction = 0.50
+				attrition = -0.50
+				supply_consumption_factor = -0.25
+				recon_factor = 0.50
+			}
+		}
+		gm_escadre_anges_esprit = {
+			picture = generic_air_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_attack_factor = 0.50
+				air_defence_factor = 0.50
+				air_agility_factor = 0.30
+				experience_gain_air_factor = 0.75
+			}
+		}
+		gm_chasseurs_celestes_esprit = {
+			picture = generic_air_fighter
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_superiority_efficiency = 0.50
+				air_maximum_speed_factor = 0.25
+				air_range_factor = 0.30
+				air_ace_generation_chance_factor = 1.0
+			}
+		}
+		gm_bombardiers_justice_esprit = {
+			picture = generic_air_interception
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_cas_efficiency = 0.75
+				air_bombing_targetting = 0.75
+				air_strategic_bomber_bombing_factor = 0.75
+				army_bonus_air_superiority_factor = 0.50
+			}
+		}
+		gm_bases_aeriennes_esprit = {
+			picture = generic_air_research
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_accidents_factor = -0.75
+				air_fuel_consumption_factor = -0.40
+				air_night_penalty = -0.50
+				air_weather_penalty = -0.50
+				production_speed_air_base_factor = 1.0
+			}
+		}
+		gm_radar_divin_esprit = {
+			picture = generic_radar
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_detection = 0.75
+				air_mission_efficiency = 0.40
+				enemy_army_bonus_air_superiority_factor = -0.50
+				production_speed_radar_station_factor = 1.0
+			}
+		}
+		gm_jets_cosmiques_esprit = {
+			picture = generic_rocket_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				air_maximum_speed_factor = 0.40
+				air_agility_factor = 0.40
+				air_attack_factor = 0.50
+				air_range_factor = 0.50
+			}
+		}
+		gm_flotte_paix_esprit = {
+			picture = generic_navy_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_damage_factor = 0.40
+				naval_defense_factor = 0.40
+				navy_org_factor = 0.30
+				experience_gain_navy_factor = 0.75
+			}
+		}
+		gm_chantiers_navals_esprit = {
+			picture = generic_naval_manufacturer_1
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.50
+				production_speed_dockyard_factor = 1.0
+				repair_speed_factor = 1.0
+			}
+		}
+		gm_sous_marins_esprit = {
+			picture = generic_navy_submarines
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				navy_submarine_attack_factor = 0.75
+				convoy_raiding_efficiency_factor = 0.75
+				naval_torpedo_hit_chance_factor = 0.50
+				naval_speed_factor = 0.20
+			}
+		}
+		gm_cuirasses_lumiere_esprit = {
+			picture = generic_sea_focused_navy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				navy_capital_ship_attack_factor = 0.75
+				navy_capital_ship_defence_factor = 0.75
+				naval_heavy_gun_hit_chance_factor = 0.50
+				naval_hit_chance = 0.25
+			}
+		}
+		gm_porte_avions_esprit = {
+			picture = generic_navy_carrier_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				navy_carrier_air_attack_factor = 0.75
+				navy_carrier_air_targetting_factor = 0.75
+				navy_carrier_air_agility_factor = 0.50
+				naval_strike_attack_factor = 0.75
+				naval_strike_targetting_factor = 0.75
+			}
+		}
+		gm_fusiliers_marins_esprit = {
+			picture = generic_naval_invasion
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_invasion_capacity = 30
+				naval_invasion_prep_speed = 1.0
+				amphibious_invasion = 1.0
+				navy_screen_attack_factor = 0.50
+				navy_screen_defence_factor = 0.50
+			}
+		}
+		gm_conseil_des_sages_esprit = {
+			picture = generic_political_support
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.5
+				stability_factor = 0.10
+			}
+		}
+		gm_ministere_paix_esprit = {
+			picture = generic_central_management
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.25
+				stability_factor = 0.05
+			}
+		}
+		gm_conscription_sacree_esprit = {
+			picture = generic_manpower_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription = 0.02
+				conscription_factor = 0.25
+				monthly_population = 0.50
+			}
+		}
+		gm_economie_de_lumiere_esprit = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.25
+				production_speed_buildings_factor = 0.25
+			}
+		}
+		gm_commerce_equitable_esprit = {
+			picture = generic_economic_increase
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.25
+				trade_opinion_factor = 0.50
+				consumer_goods_factor = -0.05
+			}
+		}
+		gm_mobilisation_economique_esprit = {
+			picture = generic_war_preparation
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.30
+				production_speed_arms_factory_factor = 0.50
+				line_change_production_efficiency_factor = 0.50
+				production_factory_max_efficiency_factor = 0.15
+			}
+		}
+		gm_choix_du_regime_esprit = {
+			picture = generic_king_handled
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.25
+				war_support_factor = 0.10
+			}
+		}
+		gm_cour_de_lumiere_esprit = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.20
+				command_power_gain = 0.5
+				army_morale_factor = 0.15
+			}
+		}
+		gm_referendum_cosmique_esprit = {
+			picture = generic_democratic_drift_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.20
+				research_speed_factor = 0.10
+			}
+		}
+		gm_benelux_lumiere_esprit = {
+			picture = generic_conference
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				autonomy_manpower_share = 0.25
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		gm_garanties_paix_esprit = {
+			picture = generic_flexible_foreign_policy2
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				guarantee_tension = -0.50
+				defensive_war_stability_factor = 0.25
+				army_core_defence_factor = 0.20
+			}
+		}
+		gm_protectorats_lumiere_esprit = {
+			picture = generic_foreign_capital
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				subjects_autonomy_gain = -0.50
+				autonomy_manpower_share = 0.25
+				industrial_capacity_factory = 0.10
+			}
+		}
+		gm_revelation_esprit = {
+			picture = generic_political_support
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.5
+				stability_factor = 0.10
+				war_support_factor = 0.10
+			}
+		}
+		gm_elvita_esprit = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.20
+				stability_factor = 0.10
+			}
+		}
+		gm_droit_divin_esprit = {
+			picture = generic_king_handled
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.10
+			}
+		}
+		gm_cinquante_engagements_esprit = {
+			picture = generic_constitutional_guarantees
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.5
+				consumer_goods_factor = -0.05
+			}
+		}
+		gm_zero_parrainage_esprit = {
+			picture = generic_secret_police
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.15
+			}
+		}
+		gm_villeneuve_esclapon_esprit = {
+			picture = generic_local_self_management
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.25
+				local_resources_factor = 0.15
+			}
+		}
+		gm_rompre_allies_esprit = {
+			picture = generic_flexible_foreign_policy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				justify_war_goal_time = -0.25
+				war_support_factor = 0.15
+			}
+		}
+		gm_vierge_serres_esprit = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.20
+				stability_factor = 0.05
+			}
+		}
+		gm_nostradamus_esprit = {
+			picture = generic_intel_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.10
+				planning_speed = 0.25
+			}
+		}
+		gm_merlin_esprit = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.15
+			}
+		}
+		gm_cite_de_lumiere_esprit = {
+			picture = generic_improved_industries
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.20
+				production_speed_buildings_factor = 0.20
+			}
+		}
+		gm_societe_elvita_esprit = {
+			picture = generic_industrial_concern_1
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.10
+				production_factory_efficiency_gain_factor = 0.25
+			}
+		}
+		gm_queyras_esprit = {
+			picture = generic_exploit_mines
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.30
+			}
+		}
+		gm_toubab_dialaw_esprit = {
+			picture = generic_immigration
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.30
+				conscription = 0.02
+			}
+		}
+		gm_marche_pacifique_esprit = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.25
+				attrition = -0.25
+			}
+		}
+		gm_hommes_verts_esprit = {
+			picture = generic_guerilla_warfare
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.25
+				army_defence_factor = 0.25
+				land_night_attack = 0.30
+			}
+		}
+		gm_paix_voisins_esprit = {
+			picture = generic_war_preparation
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.15
+				compliance_growth = 0.25
+				resistance_growth = -0.25
+			}
+		}
+		gm_paix_albion_esprit = {
+			picture = generic_naval_invade_britain
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_invasion_prep_speed = 0.50
+				amphibious_invasion = 0.50
+				naval_damage_factor = 0.15
+			}
+		}
+		gm_paix_mediterranee_esprit = {
+			picture = generic_coastal_navy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_speed_factor = 0.15
+				army_defence_factor = 0.15
+				compliance_growth = 0.25
+			}
+		}
+		gm_paix_ours_rouge_esprit = {
+			picture = generic_attack_soviet_union
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.25
+				supply_consumption_factor = -0.15
+			}
+		}
+		gm_paix_nouveau_monde_esprit = {
+			picture = generic_usa_conflict
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				naval_invasion_capacity = 10
+				industrial_capacity_factory = 0.15
+			}
+		}
+		gm_paix_soleil_levant_esprit = {
+			picture = generic_japanese_conflict
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				navy_carrier_air_attack_factor = 0.25
+				naval_damage_factor = 0.20
+			}
+		}
+		gm_paix_universelle_esprit = {
+			picture = generic_conference
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				non_core_manpower = 0.25
+				compliance_growth = 0.50
+			}
+		}
+		gm_cap_aldebaran_esprit = {
+			picture = generic_rocket_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.25
+				stability_factor = 0.25
+				war_support_factor = 0.25
+			}
+		}
+	}
+}

@@ -1,0 +1,949 @@
+# Look de Lumière dans les concepteurs de chars et d'avions, seulement quand Durif règne.
+# Généré par sources_icones/3d/unites/gen_concepteur.py. Chargé après les fichiers 00_ du jeu ;
+# le poids élevé place nos choix en tête de liste (donc choisis par défaut pour un nouveau design).
+FRA = {
+	cv_small_plane_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium GFX_gm_chasseur_1_medium GFX_gm_chasseur_2_medium GFX_gm_chasseur_3_medium GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_0_entity gm_chasseur_1_entity gm_chasseur_2_entity gm_chasseur_3_entity gm_chasseur_4_entity }
+		}
+	}
+	cv_small_plane_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium }
+			models = { gm_chasseur_0_entity }
+		}
+	}
+	cv_small_plane_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_1_medium }
+			models = { gm_chasseur_1_entity }
+		}
+	}
+	cv_small_plane_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_2_medium }
+			models = { gm_chasseur_2_entity }
+		}
+	}
+	cv_small_plane_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_3_medium }
+			models = { gm_chasseur_3_entity }
+		}
+	}
+	cv_small_plane_airframe_4 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_4_entity }
+		}
+	}
+	cv_small_plane_cas_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium GFX_gm_chasseur_1_medium GFX_gm_chasseur_2_medium GFX_gm_chasseur_3_medium GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_0_entity gm_chasseur_1_entity gm_chasseur_2_entity gm_chasseur_3_entity gm_chasseur_4_entity }
+		}
+	}
+	cv_small_plane_cas_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium }
+			models = { gm_chasseur_0_entity }
+		}
+	}
+	cv_small_plane_cas_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_1_medium }
+			models = { gm_chasseur_1_entity }
+		}
+	}
+	cv_small_plane_cas_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_2_medium }
+			models = { gm_chasseur_2_entity }
+		}
+	}
+	cv_small_plane_cas_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_3_medium }
+			models = { gm_chasseur_3_entity }
+		}
+	}
+	cv_small_plane_cas_airframe_4 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_4_entity }
+		}
+	}
+	cv_small_plane_naval_bomber_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium GFX_gm_chasseur_1_medium GFX_gm_chasseur_2_medium GFX_gm_chasseur_3_medium GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_0_entity gm_chasseur_1_entity gm_chasseur_2_entity gm_chasseur_3_entity gm_chasseur_4_entity }
+		}
+	}
+	cv_small_plane_naval_bomber_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium }
+			models = { gm_chasseur_0_entity }
+		}
+	}
+	cv_small_plane_naval_bomber_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_1_medium }
+			models = { gm_chasseur_1_entity }
+		}
+	}
+	cv_small_plane_naval_bomber_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_2_medium }
+			models = { gm_chasseur_2_entity }
+		}
+	}
+	cv_small_plane_naval_bomber_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_3_medium }
+			models = { gm_chasseur_3_entity }
+		}
+	}
+	heavy_tank_aa_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium GFX_gm_char_lourd_1_medium GFX_gm_char_lourd_2_medium GFX_gm_char_lourd_3_medium GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_0_entity gm_char_lourd_1_entity gm_char_lourd_2_entity gm_char_lourd_3_entity gm_char_lourd_4_entity }
+		}
+	}
+	heavy_tank_aa_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium }
+			models = { gm_char_lourd_0_entity }
+		}
+	}
+	heavy_tank_aa_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_1_medium }
+			models = { gm_char_lourd_1_entity }
+		}
+	}
+	heavy_tank_aa_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_2_medium }
+			models = { gm_char_lourd_2_entity }
+		}
+	}
+	heavy_tank_aa_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_3_medium }
+			models = { gm_char_lourd_3_entity }
+		}
+	}
+	heavy_tank_artillery_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium GFX_gm_char_lourd_1_medium GFX_gm_char_lourd_2_medium GFX_gm_char_lourd_3_medium GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_0_entity gm_char_lourd_1_entity gm_char_lourd_2_entity gm_char_lourd_3_entity gm_char_lourd_4_entity }
+		}
+	}
+	heavy_tank_artillery_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_2_medium }
+			models = { gm_char_lourd_2_entity }
+		}
+	}
+	heavy_tank_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium GFX_gm_char_lourd_1_medium GFX_gm_char_lourd_2_medium GFX_gm_char_lourd_3_medium GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_0_entity gm_char_lourd_1_entity gm_char_lourd_2_entity gm_char_lourd_3_entity gm_char_lourd_4_entity }
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium }
+			models = { gm_char_lourd_0_entity }
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_1_medium }
+			models = { gm_char_lourd_1_entity }
+		}
+	}
+	heavy_tank_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_2_medium }
+			models = { gm_char_lourd_2_entity }
+		}
+	}
+	heavy_tank_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_3_medium }
+			models = { gm_char_lourd_3_entity }
+		}
+	}
+	heavy_tank_destroyer_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium GFX_gm_char_lourd_1_medium GFX_gm_char_lourd_2_medium GFX_gm_char_lourd_3_medium GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_0_entity gm_char_lourd_1_entity gm_char_lourd_2_entity gm_char_lourd_3_entity gm_char_lourd_4_entity }
+		}
+	}
+	heavy_tank_destroyer_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium }
+			models = { gm_char_lourd_0_entity }
+		}
+	}
+	heavy_tank_destroyer_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_1_medium }
+			models = { gm_char_lourd_1_entity }
+		}
+	}
+	heavy_tank_destroyer_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_2_medium }
+			models = { gm_char_lourd_2_entity }
+		}
+	}
+	heavy_tank_destroyer_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_3_medium }
+			models = { gm_char_lourd_3_entity }
+		}
+	}
+	heavy_tank_flame_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_0_medium GFX_gm_char_lourd_1_medium GFX_gm_char_lourd_2_medium GFX_gm_char_lourd_3_medium GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_0_entity gm_char_lourd_1_entity gm_char_lourd_2_entity gm_char_lourd_3_entity gm_char_lourd_4_entity }
+		}
+	}
+	jet_strat_bomber_equipment = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_lourd_4_medium }
+			models = { gm_bombardier_lourd_4_entity }
+		}
+	}
+	jet_tac_bomber_equipment = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_4_medium }
+			models = { gm_bombardier_4_entity }
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_lourd_0_medium GFX_gm_bombardier_lourd_1_medium GFX_gm_bombardier_lourd_2_medium GFX_gm_bombardier_lourd_3_medium GFX_gm_bombardier_lourd_4_medium }
+			models = { gm_bombardier_lourd_0_entity gm_bombardier_lourd_1_entity gm_bombardier_lourd_2_entity gm_bombardier_lourd_3_entity gm_bombardier_lourd_4_entity }
+		}
+	}
+	large_plane_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_lourd_0_medium }
+			models = { gm_bombardier_lourd_0_entity }
+		}
+	}
+	large_plane_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_lourd_1_medium }
+			models = { gm_bombardier_lourd_1_entity }
+		}
+	}
+	large_plane_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_lourd_2_medium }
+			models = { gm_bombardier_lourd_2_entity }
+		}
+	}
+	large_plane_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_lourd_3_medium }
+			models = { gm_bombardier_lourd_3_entity }
+		}
+	}
+	large_plane_airframe_4 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_lourd_4_medium }
+			models = { gm_bombardier_lourd_4_entity }
+		}
+	}
+	light_tank_aa_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium GFX_gm_char_leger_1_medium GFX_gm_char_leger_2_medium GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_0_entity gm_char_leger_1_entity gm_char_leger_2_entity gm_char_leger_3_entity }
+		}
+	}
+	light_tank_aa_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium }
+			models = { gm_char_leger_0_entity }
+		}
+	}
+	light_tank_aa_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_1_medium }
+			models = { gm_char_leger_1_entity }
+		}
+	}
+	light_tank_aa_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_2_medium }
+			models = { gm_char_leger_2_entity }
+		}
+	}
+	light_tank_aa_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_3_entity }
+		}
+	}
+	light_tank_artillery_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium GFX_gm_char_leger_1_medium GFX_gm_char_leger_2_medium GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_0_entity gm_char_leger_1_entity gm_char_leger_2_entity gm_char_leger_3_entity }
+		}
+	}
+	light_tank_artillery_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_2_medium }
+			models = { gm_char_leger_2_entity }
+		}
+	}
+	light_tank_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium GFX_gm_char_leger_1_medium GFX_gm_char_leger_2_medium GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_0_entity gm_char_leger_1_entity gm_char_leger_2_entity gm_char_leger_3_entity }
+		}
+	}
+	light_tank_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium }
+			models = { gm_char_leger_0_entity }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_1_medium }
+			models = { gm_char_leger_1_entity }
+		}
+	}
+	light_tank_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_2_medium }
+			models = { gm_char_leger_2_entity }
+		}
+	}
+	light_tank_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_3_entity }
+		}
+	}
+	light_tank_destroyer_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium GFX_gm_char_leger_1_medium GFX_gm_char_leger_2_medium GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_0_entity gm_char_leger_1_entity gm_char_leger_2_entity gm_char_leger_3_entity }
+		}
+	}
+	light_tank_destroyer_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium }
+			models = { gm_char_leger_0_entity }
+		}
+	}
+	light_tank_destroyer_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_1_medium }
+			models = { gm_char_leger_1_entity }
+		}
+	}
+	light_tank_destroyer_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_2_medium }
+			models = { gm_char_leger_2_entity }
+		}
+	}
+	light_tank_destroyer_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_3_entity }
+		}
+	}
+	light_tank_flame_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_leger_0_medium GFX_gm_char_leger_1_medium GFX_gm_char_leger_2_medium GFX_gm_char_leger_3_medium }
+			models = { gm_char_leger_0_entity gm_char_leger_1_entity gm_char_leger_2_entity gm_char_leger_3_entity }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_0_medium GFX_gm_bombardier_1_medium GFX_gm_bombardier_2_medium GFX_gm_bombardier_3_medium GFX_gm_bombardier_4_medium }
+			models = { gm_bombardier_0_entity gm_bombardier_1_entity gm_bombardier_2_entity gm_bombardier_3_entity gm_bombardier_4_entity }
+		}
+	}
+	medium_plane_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_0_medium }
+			models = { gm_bombardier_0_entity }
+		}
+	}
+	medium_plane_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_1_medium }
+			models = { gm_bombardier_1_entity }
+		}
+	}
+	medium_plane_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_2_medium }
+			models = { gm_bombardier_2_entity }
+		}
+	}
+	medium_plane_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_3_medium }
+			models = { gm_bombardier_3_entity }
+		}
+	}
+	medium_plane_airframe_4 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_4_medium }
+			models = { gm_bombardier_4_entity }
+		}
+	}
+	medium_plane_fighter_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_0_medium GFX_gm_bombardier_1_medium GFX_gm_bombardier_2_medium GFX_gm_bombardier_3_medium GFX_gm_bombardier_4_medium }
+			models = { gm_bombardier_0_entity gm_bombardier_1_entity gm_bombardier_2_entity gm_bombardier_3_entity gm_bombardier_4_entity }
+		}
+	}
+	medium_plane_fighter_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_1_medium }
+			models = { gm_bombardier_1_entity }
+		}
+	}
+	medium_plane_fighter_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_2_medium }
+			models = { gm_bombardier_2_entity }
+		}
+	}
+	medium_plane_fighter_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_bombardier_3_medium }
+			models = { gm_bombardier_3_entity }
+		}
+	}
+	medium_tank_aa_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium GFX_gm_char_moyen_1_medium GFX_gm_char_moyen_2_medium GFX_gm_char_moyen_3_medium GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_0_entity gm_char_moyen_1_entity gm_char_moyen_2_entity gm_char_moyen_3_entity gm_char_moyen_4_entity }
+		}
+	}
+	medium_tank_aa_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium }
+			models = { gm_char_moyen_0_entity }
+		}
+	}
+	medium_tank_aa_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_1_medium }
+			models = { gm_char_moyen_1_entity }
+		}
+	}
+	medium_tank_aa_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_2_medium }
+			models = { gm_char_moyen_2_entity }
+		}
+	}
+	medium_tank_aa_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_3_medium }
+			models = { gm_char_moyen_3_entity }
+		}
+	}
+	medium_tank_artillery_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium GFX_gm_char_moyen_1_medium GFX_gm_char_moyen_2_medium GFX_gm_char_moyen_3_medium GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_0_entity gm_char_moyen_1_entity gm_char_moyen_2_entity gm_char_moyen_3_entity gm_char_moyen_4_entity }
+		}
+	}
+	medium_tank_artillery_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium }
+			models = { gm_char_moyen_0_entity }
+		}
+	}
+	medium_tank_artillery_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_1_medium }
+			models = { gm_char_moyen_1_entity }
+		}
+	}
+	medium_tank_artillery_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_2_medium }
+			models = { gm_char_moyen_2_entity }
+		}
+	}
+	medium_tank_artillery_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_3_medium }
+			models = { gm_char_moyen_3_entity }
+		}
+	}
+	medium_tank_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium GFX_gm_char_moyen_1_medium GFX_gm_char_moyen_2_medium GFX_gm_char_moyen_3_medium GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_0_entity gm_char_moyen_1_entity gm_char_moyen_2_entity gm_char_moyen_3_entity gm_char_moyen_4_entity }
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium }
+			models = { gm_char_moyen_0_entity }
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_1_medium }
+			models = { gm_char_moyen_1_entity }
+		}
+	}
+	medium_tank_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_2_medium }
+			models = { gm_char_moyen_2_entity }
+		}
+	}
+	medium_tank_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_3_medium }
+			models = { gm_char_moyen_3_entity }
+		}
+	}
+	medium_tank_destroyer_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium GFX_gm_char_moyen_1_medium GFX_gm_char_moyen_2_medium GFX_gm_char_moyen_3_medium GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_0_entity gm_char_moyen_1_entity gm_char_moyen_2_entity gm_char_moyen_3_entity gm_char_moyen_4_entity }
+		}
+	}
+	medium_tank_destroyer_chassis_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium }
+			models = { gm_char_moyen_0_entity }
+		}
+	}
+	medium_tank_destroyer_chassis_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_1_medium }
+			models = { gm_char_moyen_1_entity }
+		}
+	}
+	medium_tank_destroyer_chassis_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_2_medium }
+			models = { gm_char_moyen_2_entity }
+		}
+	}
+	medium_tank_destroyer_chassis_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_3_medium }
+			models = { gm_char_moyen_3_entity }
+		}
+	}
+	medium_tank_flame_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_0_medium GFX_gm_char_moyen_1_medium GFX_gm_char_moyen_2_medium GFX_gm_char_moyen_3_medium GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_0_entity gm_char_moyen_1_entity gm_char_moyen_2_entity gm_char_moyen_3_entity gm_char_moyen_4_entity }
+		}
+	}
+	modern_tank_aa_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_4_entity }
+		}
+	}
+	modern_tank_artillery_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_4_entity }
+		}
+	}
+	modern_tank_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_4_entity }
+		}
+	}
+	modern_tank_destroyer_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_moyen_4_medium }
+			models = { gm_char_moyen_4_entity }
+		}
+	}
+	small_plane_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium GFX_gm_chasseur_1_medium GFX_gm_chasseur_2_medium GFX_gm_chasseur_3_medium GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_0_entity gm_chasseur_1_entity gm_chasseur_2_entity gm_chasseur_3_entity gm_chasseur_4_entity }
+		}
+	}
+	small_plane_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium }
+			models = { gm_chasseur_0_entity }
+		}
+	}
+	small_plane_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_1_medium }
+			models = { gm_chasseur_1_entity }
+		}
+	}
+	small_plane_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_2_medium }
+			models = { gm_chasseur_2_entity }
+		}
+	}
+	small_plane_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_3_medium }
+			models = { gm_chasseur_3_entity }
+		}
+	}
+	small_plane_airframe_4 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_4_entity }
+		}
+	}
+	small_plane_airframe_5 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_4_entity }
+		}
+	}
+	small_plane_cas_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium GFX_gm_chasseur_1_medium GFX_gm_chasseur_2_medium GFX_gm_chasseur_3_medium GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_0_entity gm_chasseur_1_entity gm_chasseur_2_entity gm_chasseur_3_entity gm_chasseur_4_entity }
+		}
+	}
+	small_plane_cas_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium }
+			models = { gm_chasseur_0_entity }
+		}
+	}
+	small_plane_cas_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_1_medium }
+			models = { gm_chasseur_1_entity }
+		}
+	}
+	small_plane_cas_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_2_medium }
+			models = { gm_chasseur_2_entity }
+		}
+	}
+	small_plane_cas_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_3_medium }
+			models = { gm_chasseur_3_entity }
+		}
+	}
+	small_plane_cas_airframe_4 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_4_entity }
+		}
+	}
+	small_plane_naval_bomber_airframe = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium GFX_gm_chasseur_1_medium GFX_gm_chasseur_2_medium GFX_gm_chasseur_3_medium GFX_gm_chasseur_4_medium }
+			models = { gm_chasseur_0_entity gm_chasseur_1_entity gm_chasseur_2_entity gm_chasseur_3_entity gm_chasseur_4_entity }
+		}
+	}
+	small_plane_naval_bomber_airframe_0 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_0_medium }
+			models = { gm_chasseur_0_entity }
+		}
+	}
+	small_plane_naval_bomber_airframe_1 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_1_medium }
+			models = { gm_chasseur_1_entity }
+		}
+	}
+	small_plane_naval_bomber_airframe_2 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_2_medium }
+			models = { gm_chasseur_2_entity }
+		}
+	}
+	small_plane_naval_bomber_airframe_3 = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_chasseur_3_medium }
+			models = { gm_chasseur_3_entity }
+		}
+	}
+	super_heavy_tank_aa_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_4_entity }
+		}
+	}
+	super_heavy_tank_artillery_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_4_entity }
+		}
+	}
+	super_heavy_tank_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_4_entity }
+		}
+	}
+	super_heavy_tank_destroyer_chassis = {
+		pool = {
+			limit = { has_country_flag = gm_monarque_au_pouvoir }
+			weight = 100
+			icons = { GFX_gm_char_lourd_4_medium }
+			models = { gm_char_lourd_4_entity }
+		}
+	}
+}

@@ -1,0 +1,54 @@
+equipments = {
+	# Le vaisseau doré de la Vierge Marie, 300 mètres de long, vu au-dessus de la RN7
+	gm_vaisseau_dore_equipment = {
+		year = 1936
+
+		is_archetype = yes
+		is_convertable = no
+		picture = gm_vaisseau_dore_equipment
+		is_buildable = no
+		type = {
+			fighter
+		}
+		allowed_types = {
+			fighter
+			interceptor
+		}
+		allow_mission_type = training
+		group_by = archetype
+		sprite = gm_vaisseau_dore
+		air_map_icon_frame = 1
+		interface_category = interface_category_air
+		interface_overview_category_index = 1
+	}
+
+	gm_vaisseau_dore_equipment_1 = {
+		year = 1936
+
+		archetype = gm_vaisseau_dore_equipment
+		picture = gm_vaisseau_dore_equipment_1
+		priority = 100
+
+		allow_mission_type = {
+			air_superiority
+			interception
+		}
+
+		air_range = 5000
+		maximum_speed = 900
+		air_agility = 90
+		air_attack = 250
+		air_defence = 120
+		air_superiority = 25
+		reliability = 1.0
+		surface_detection = 60
+
+		lend_lease_cost = 20
+		resources = {
+			aluminium = 2
+		}
+		build_cost_ic = 40
+		manpower = 20
+		fuel_consumption = 0.5
+	}
+}

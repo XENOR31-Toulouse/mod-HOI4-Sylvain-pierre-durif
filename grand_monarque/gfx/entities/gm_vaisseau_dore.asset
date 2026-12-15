@@ -1,0 +1,21 @@
+# Le vaisseau doré de la Vierge Marie (modèle fait dans Blender, sources dans sources_icones/3d)
+entity = {
+	name = "gm_vaisseau_dore_entity"
+	pdxmesh = "gm_vaisseau_dore_mesh"
+
+	default_state = "idle"
+	state = { name = "idle"
+		event = { trigger_once = yes sound = { soundeffect = "airplane_heavy_idle_01" } }
+	}
+	state = { name = "fire" looping = yes
+		event = { time = 0 node = "gun1" particle = "plane_mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "airplane_light_fire" } }
+		event = { time = 0 node = "gun2" particle = "plane_mg_muzzle_particle" keep_particle = yes }
+	}
+	state = { name = "bomb"
+		event = { time = 0 node = "bomb" particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+	}
+	state = { name = "crash" looping = yes
+		event = { time = 0 node = "engine1" particle = "explosion_particle" keep_particle = yes sound = { soundeffect = "airplane_crash" } }
+	}
+	scale = 0.288
+}

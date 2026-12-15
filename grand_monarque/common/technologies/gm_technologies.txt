@@ -1,0 +1,14 @@
+# Technologie cachée, donnée par le focus « Les Vaisseaux Dorés »
+technologies = {
+	gm_tech_vaisseau_dore = {
+		allow = {
+			always = no
+		}
+
+		start_year = 1936
+
+		enable_equipments = {
+			gm_vaisseau_dore_equipment_1
+		}
+	}
+}

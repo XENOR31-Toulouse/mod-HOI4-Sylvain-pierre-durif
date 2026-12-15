@@ -1,0 +1,149 @@
+characters = {
+	FRA_sylvain_durif = {
+		name = FRA_sylvain_durif
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/Portrait_France_Sylvain_Durif.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_christ_cosmique_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+
+	# Maréchal recruté par le focus « La Garde de l'Homme Vert »
+	FRA_homme_vert = {
+		name = FRA_homme_vert
+		portraits = {
+			army = {
+				large = "gfx/leaders/FRA/Portrait_France_Generic_land_1.dds"
+			}
+		}
+		field_marshal = {
+			traits = { brilliant_strategist offensive_doctrine logistics_wizard inspirational_leader organisational_leader }
+			skill = 9
+			attack_skill = 9
+			defense_skill = 9
+			planning_skill = 9
+			logistics_skill = 9
+			legacy_id = -1
+		}
+	}
+
+	FRA_gm_ministre_paix = {
+		name = FRA_gm_ministre_paix
+		portraits = {
+			civilian = {
+				small = "GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = gm_ministre_paix_token
+			allowed = { original_tag = FRA }
+			available = { has_completed_focus = gm_ministere_paix }
+			visible = { has_completed_focus = gm_ministere_paix }
+			cost = 100
+			traits = { silent_workhorse }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	FRA_gm_grand_argentier = {
+		name = FRA_gm_grand_argentier
+		portraits = {
+			civilian = {
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = gm_grand_argentier_token
+			allowed = { original_tag = FRA }
+			available = { has_completed_focus = gm_ministere_paix }
+			visible = { has_completed_focus = gm_ministere_paix }
+			cost = 100
+			traits = { captain_of_industry }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	FRA_gm_gardien_doctrine = {
+		name = FRA_gm_gardien_doctrine
+		portraits = {
+			civilian = {
+				small = "GFX_idea_generic_political_advisor_europe_3"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = gm_gardien_doctrine_token
+			allowed = { original_tag = FRA }
+			available = { has_completed_focus = gm_ministere_paix }
+			visible = { has_completed_focus = gm_ministere_paix }
+			cost = 100
+			traits = { ideological_crusader }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	FRA_gm_marechal_lumiere = {
+		name = FRA_gm_marechal_lumiere
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_1"
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = gm_marechal_lumiere_token
+			allowed = { original_tag = FRA }
+			available = { has_completed_focus = gm_etat_major }
+			visible = { has_completed_focus = gm_etat_major }
+			cost = 100
+			traits = { army_chief_offensive_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	FRA_gm_archange_air = {
+		name = FRA_gm_archange_air
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_1"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = gm_archange_air_token
+			allowed = { original_tag = FRA }
+			available = { has_completed_focus = gm_etat_major }
+			visible = { has_completed_focus = gm_etat_major }
+			cost = 100
+			traits = { air_chief_ground_support_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	FRA_gm_amiral_eaux = {
+		name = FRA_gm_amiral_eaux
+		portraits = {
+			navy = {
+				small = "GFX_idea_generic_navy_europe_1"
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = gm_amiral_eaux_token
+			allowed = { original_tag = FRA }
+			available = { has_completed_focus = gm_etat_major }
+			visible = { has_completed_focus = gm_etat_major }
+			cost = 100
+			traits = { navy_chief_decisive_battle_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

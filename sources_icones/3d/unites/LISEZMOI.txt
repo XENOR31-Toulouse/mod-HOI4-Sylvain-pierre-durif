@@ -1,0 +1,35 @@
+Unités « de Lumière » du Grand Monarque : chars, canon, avions et navires blanc et or, modélisés par script dans Blender.
+Elles remplacent sur la carte les modèles 3D de la France (entités FRA_* du jeu), sans changer les statistiques.
+
+Chaîne complète (Blender : E:\SteamLibrary\steamapps\common\Blender\blender.exe) :
+  blender --background --factory-startup --python inspecte_vanilla.py                 (tailles et points d'attache des modèles du jeu)
+  blender --background --factory-startup --python construit.py -- work [id ...]       (modèles + aperçus work/apercu_*.png)
+  blender --background --factory-startup --python exporte.py -- work <mod> <id>       (UV, cuisson, .mesh ; une unité par appel)
+  python textures.py work <mod> <id> [...]                                            (DDS DXT5 avec mipmaps, comme le jeu ; numpy et Pillow 11.2+)
+  python entites.py <dossier_hoi4> <mod>                                              (gfx/entities/zzz_gm_unites_lumiere.asset)
+  blender --background --factory-startup --python verif.py -- <mod> work <id> [...]   (réimport du .mesh et rendu de contrôle)
+
+Ids : une version par génération, <famille>_<génération> (liste dans familles.py, formes dans construit.py/GENS) :
+      gm_char_leger_0-3, gm_char_moyen_0-4 (4 = moderne), gm_char_lourd_0-4 (4 = super-lourd),
+      gm_chasseur_0-4, gm_bombardier_0-4, gm_bombardier_lourd_0-4 (0 = biplan/1933, 4 = réaction),
+      gm_cuirasse_1-5 (5 = super-lourd), gm_croiseur_1-4, gm_porte_avions_1-3.
+      La génération suit le numéro du type du jeu (light_tank_chassis_2 -> gm_char_leger_2) : familles.unite_pour_type.
+      Tout refaire : construit.py puis exporte.py pour chaque id de work/ids_generations.txt, textures.py, icone_rendus.py,
+      icones_designs.py, entites.py, gen_designs.py, gen_concepteur.py.
+Fichiers du mod : gfx/models/units/gm_lumiere/ (41 .mesh + 123 DDS), gfx/entities/gm_unites_lumiere.asset et .gfx.
+Le fichier d'entités recopie les entités françaises de HOI4 1.20 : à régénérer avec entites.py après une grosse mise à jour du jeu.
+
+Look réservé au règne de Durif (designs de Lumière) :
+  La France républicaine garde ses modèles et icônes d'origine. Quand Durif prend le pouvoir (événement
+  grand_monarque.1, option A), l'effet gm_creer_designs_lumiere crée des copies « de Lumière » des designs
+  français, avec nos modèles (model = "gm_<id>_entity") et nos icônes (icon = "GFX_gm_<id>_medium").
+  Les designs d'une technologie pas encore recherchée apparaissent quand elle l'est.
+  python entites.py <dossier_hoi4> <mod>             -> gfx/entities/gm_unites_lumiere.asset
+  blender --background --factory-startup --python icone_rendus.py -- work <id> [...]   (profils work/profil_*.png)
+  python icones_designs.py <dossier_hoi4> <mod> work -> gfx/interface/technologies/gm_lumiere/*.dds + interface/gm_lumiere_icones.gfx
+  python gen_designs.py <dossier_hoi4> <mod>         -> common/scripted_effects/gm_designs_lumiere.txt
+  (icones_designs.py a besoin de numpy, scipy, Pillow.)
+  icones.py et planche_icones.py remplaçaient les icônes de toute la France : ils ne servent plus.
+  Le canon céleste n'est plus utilisé : l'artillerie n'a pas de design où choisir un modèle.
+  python gen_concepteur.py <dossier_hoi4> <mod>      -> gfx/interface/equipmentdesigner/graphic_db/zz_gm_lumiere_icons.txt
+  (concepteurs de chars et d'avions : sous Durif, nos icônes et modèles passent en tête de liste, donc par défaut)

@@ -1,0 +1,14 @@
+leader_traits = {
+	gm_christ_cosmique_trait = {
+		random = no
+		political_power_gain = 1
+		stability_factor = 0.25
+		war_support_factor = 0.25
+		justify_war_goal_time = -0.50
+		research_speed_factor = 0.10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

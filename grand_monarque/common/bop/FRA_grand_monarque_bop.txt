@@ -1,0 +1,79 @@
+# La Balance Cosmique : le peuple rit-il du Grand Monarque, ou croit-il en lui ?
+# Valeurs négatives = Fou Rire (pouvoir politique, stabilité) ; positives = Ferveur (armée, Énergie Cosmique).
+gm_balance_cosmique = {
+	initial_value = 0
+	left_side = gm_bop_fou_rire
+	right_side = gm_bop_ferveur
+	decision_category = gm_missions_cosmiques
+
+	range = {
+		id = gm_bop_perplexite
+		min = -0.2
+		max = 0.2
+		modifier = {
+			political_power_gain = 0.5
+			stability_factor = 0.05
+		}
+	}
+
+	side = {
+		id = gm_bop_fou_rire
+		icon = GFX_bop_gm_fou_rire
+		range = {
+			id = gm_bop_rire_moqueur
+			min = -0.6
+			max = -0.2
+			modifier = {
+				political_power_gain = 1
+				stability_factor = 0.15
+				war_support_factor = -0.10
+			}
+		}
+		range = {
+			id = gm_bop_fou_rire_national
+			min = -1
+			max = -0.6
+			modifier = {
+				political_power_gain = 2
+				stability_factor = 0.30
+				war_support_factor = -0.25
+				conscription_factor = -0.25
+			}
+			on_activate = {
+				country_event = { id = grand_monarque.10 }
+			}
+		}
+	}
+
+	side = {
+		id = gm_bop_ferveur
+		icon = GFX_bop_gm_ferveur
+		range = {
+			id = gm_bop_croyance
+			min = 0.2
+			max = 0.6
+			modifier = {
+				war_support_factor = 0.15
+				army_morale_factor = 0.15
+				conscription_factor = 0.25
+				research_speed_factor = -0.05
+			}
+		}
+		range = {
+			id = gm_bop_ferveur_cosmique
+			min = 0.6
+			max = 1
+			modifier = {
+				war_support_factor = 0.30
+				army_morale_factor = 0.30
+				army_attack_factor = 0.15
+				conscription_factor = 0.50
+				research_speed_factor = -0.15
+				stability_factor = -0.10
+			}
+			on_activate = {
+				country_event = { id = grand_monarque.11 }
+			}
+		}
+	}
+}

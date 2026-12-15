@@ -1,0 +1,20 @@
+# Qui peut accueillir le Grand Monarque ?
+gm_grand_monarque = {
+	name = "RULE_GM_GRAND_MONARQUE"
+	group = "RULE_GROUP_GAMEPLAY"
+	default = {
+		name = GM_JOUEUR
+		text = "RULE_OPTION_GM_JOUEUR"
+		desc = "RULE_OPTION_GM_JOUEUR_DESC"
+	}
+	option = {
+		name = GM_TOUJOURS
+		text = "RULE_OPTION_GM_TOUJOURS"
+		desc = "RULE_OPTION_GM_TOUJOURS_DESC"
+	}
+	option = {
+		name = GM_JAMAIS
+		text = "RULE_OPTION_GM_JAMAIS"
+		desc = "RULE_OPTION_GM_JAMAIS_DESC"
+	}
+}

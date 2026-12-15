@@ -1,0 +1,302 @@
+gm_missions_cosmiques = {
+
+	############################################################
+	# Agir sur la Balance Cosmique (coût : pouvoir politique)
+	############################################################
+
+	# Séance de télépathie nationale : le peuple communie avec le Grand Monarque
+	gm_meditation_collective = {
+		icon = GFX_decision_generic_political_rally
+		allowed = { original_tag = FRA }
+
+		cost = 50
+		days_re_enable = 30
+
+		complete_effect = {
+			add_stability = 0.10
+			add_power_balance_value = { id = gm_balance_cosmique value = 0.10 tooltip_side = gm_bop_ferveur }
+			add_to_variable = { gm_energie = 10 }
+			clamp_variable = { var = gm_energie min = 0 max = 100 }
+			custom_effect_tooltip = gm_energie_plus_10_tt
+		}
+
+		ai_will_do = { base = 10 }
+	}
+
+	# Concert de flûte de pan au pic de Bugarach
+	gm_concert_flute_de_pan = {
+		icon = GFX_decision_generic_army_support
+		allowed = { original_tag = FRA }
+
+		available = {
+			NOT = { is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_rire_moqueur } }
+			NOT = { is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_fou_rire_national } }
+		}
+
+		cost = 50
+		days_re_enable = 30
+
+		complete_effect = {
+			add_manpower = 300000
+			add_power_balance_value = { id = gm_balance_cosmique value = 0.05 tooltip_side = gm_bop_ferveur }
+			add_to_variable = { gm_energie = 5 }
+			clamp_variable = { var = gm_energie min = 0 max = 100 }
+			custom_effect_tooltip = gm_energie_plus_5_tt
+		}
+
+		ai_will_do = { base = 10 }
+	}
+
+	# Le grand entretien : deux heures en direct, le pays rira ou croira
+	gm_grand_entretien = {
+		icon = GFX_decision_generic_political_discourse
+		allowed = { original_tag = FRA }
+
+		cost = 25
+		days_re_enable = 60
+
+		complete_effect = {
+			country_event = { id = grand_monarque.5 }
+		}
+
+		ai_will_do = { base = 5 }
+	}
+
+	# Passer aux actualités Pathé : le pays rit, mais le pays paie
+	gm_actualites_pathe = {
+		icon = GFX_decision_eng_propaganda_campaigns
+		allowed = { original_tag = FRA }
+
+		cost = 10
+		days_re_enable = 30
+
+		complete_effect = {
+			add_power_balance_value = { id = gm_balance_cosmique value = -0.20 tooltip_side = gm_bop_fou_rire }
+			add_political_power = 150
+		}
+
+		ai_will_do = { base = 3 }
+	}
+
+	############################################################
+	# Réservé au Fou Rire : le pays rit, l'économie en profite
+	############################################################
+
+	# Les imitateurs du Grand Monarque remplissent les salles
+	gm_tournee_cabarets = {
+		icon = GFX_decision_generic_speech
+		allowed = { original_tag = FRA }
+
+		available = {
+			OR = {
+				is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_rire_moqueur }
+				is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_fou_rire_national }
+			}
+		}
+
+		cost = 50
+		days_re_enable = 90
+
+		complete_effect = {
+			add_timed_idea = { idea = gm_bonne_humeur_nationale days = 90 }
+		}
+
+		ai_will_do = { base = 5 }
+	}
+
+	# Flûtes de pan, médailles et cartes postales de Bugarach
+	gm_produits_derives = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = { original_tag = FRA }
+
+		available = {
+			OR = {
+				is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_rire_moqueur }
+				is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_fou_rire_national }
+			}
+		}
+
+		cost = 75
+		days_re_enable = 60
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = ROOT }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+		}
+
+		ai_will_do = { base = 5 }
+	}
+
+	############################################################
+	# Miracles (coût : Énergie Cosmique)
+	############################################################
+
+	gm_apparition_mariale = {
+		icon = GFX_decision_generic_civil_support
+		allowed = { original_tag = FRA }
+
+		custom_cost_trigger = { check_variable = { gm_energie > 24 } }
+		custom_cost_text = gm_cout_energie_25
+		days_re_enable = 45
+
+		complete_effect = {
+			subtract_from_variable = { gm_energie = 25 }
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_power_balance_value = { id = gm_balance_cosmique value = 0.10 tooltip_side = gm_bop_ferveur }
+		}
+
+		ai_will_do = { base = 10 }
+	}
+
+	gm_convoquer_vaisseau = {
+		icon = GFX_decision_generic_air
+		allowed = { original_tag = FRA }
+
+		custom_cost_trigger = { check_variable = { gm_energie > 19 } }
+		custom_cost_text = gm_cout_energie_20
+		days_re_enable = 30
+
+		complete_effect = {
+			subtract_from_variable = { gm_energie = 20 }
+			air_experience = 200
+			navy_experience = 100
+			add_equipment_to_stockpile = { type = gm_vaisseau_dore_equipment_1 amount = 20 producer = ROOT }
+		}
+
+		ai_will_do = { base = 5 }
+	}
+
+	gm_miracle_industriel = {
+		icon = GFX_decision_generic_industry
+		allowed = { original_tag = FRA }
+
+		custom_cost_trigger = { check_variable = { gm_energie > 29 } }
+		custom_cost_text = gm_cout_energie_30
+		days_re_enable = 30
+
+		complete_effect = {
+			subtract_from_variable = { gm_energie = 30 }
+			random_owned_controlled_state = {
+				limit = { is_core_of = ROOT }
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = { type = arms_factory level = 5 instant_build = yes }
+			}
+		}
+
+		ai_will_do = { base = 10 }
+	}
+
+	gm_voyage_astral = {
+		icon = GFX_decision_generic_research
+		allowed = { original_tag = FRA }
+
+		custom_cost_trigger = { check_variable = { gm_energie > 49 } }
+		custom_cost_text = gm_cout_energie_50
+		days_re_enable = 90
+
+		complete_effect = {
+			subtract_from_variable = { gm_energie = 50 }
+			add_tech_bonus = { name = gm_voyage_astral bonus = 1.0 uses = 1 category = industry }
+			add_tech_bonus = { name = gm_voyage_astral bonus = 1.0 uses = 1 category = electronics }
+			add_tech_bonus = { name = gm_voyage_astral bonus = 1.0 uses = 1 category = infantry_weapons }
+		}
+
+		ai_will_do = { base = 10 }
+	}
+
+	# Réservé à la Ferveur Cosmique totale
+	gm_hallucination_collective = {
+		icon = GFX_decision_generic_operation
+		allowed = { original_tag = FRA }
+
+		available = {
+			is_power_balance_in_range = { id = gm_balance_cosmique range = gm_bop_ferveur_cosmique }
+			has_war = yes
+		}
+
+		custom_cost_trigger = { check_variable = { gm_energie > 59 } }
+		custom_cost_text = gm_cout_energie_60
+		days_re_enable = 90
+
+		complete_effect = {
+			subtract_from_variable = { gm_energie = 60 }
+			every_enemy_country = {
+				add_stability = -0.10
+				add_war_support = -0.15
+			}
+		}
+
+		ai_will_do = { base = 10 }
+	}
+
+	############################################################
+	# La Gouvernance Planétaire (débloquées par le focus)
+	############################################################
+
+	# Apporter la paix : but de guerre gratuit contre n'importe quel pays
+	gm_mission_de_paix = {
+		icon = GFX_decision_generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+
+		target_root_trigger = { has_country_flag = gm_croisade_lancee }
+
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { tag = ROOT }
+				NOT = { is_subject_of = ROOT }
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { has_war_with = ROOT }
+			}
+		}
+
+		visible = { has_country_flag = gm_croisade_lancee }
+		available = {
+			NOT = { has_wargoal_against = FROM }
+		}
+
+		cost = 0
+		days_re_enable = 1
+
+		complete_effect = {
+			create_wargoal = { type = annex_everything target = FROM }
+		}
+
+		ai_will_do = { base = 5 }
+	}
+
+	# Soumission cosmique : annexer d'un coup un ennemi déjà bien entamé
+	gm_soumission_cosmique = {
+		icon = GFX_decision_generic_nationalism
+		allowed = { original_tag = FRA }
+
+		target_root_trigger = { has_country_flag = gm_croisade_lancee }
+
+		target_trigger = {
+			FROM = {
+				exists = yes
+				has_war_with = ROOT
+			}
+		}
+
+		visible = { has_country_flag = gm_croisade_lancee }
+		available = {
+			FROM = { surrender_progress > 0.3 }
+		}
+
+		custom_cost_trigger = { check_variable = { gm_energie > 39 } }
+		custom_cost_text = gm_cout_energie_40
+		days_re_enable = 3
+
+		complete_effect = {
+			subtract_from_variable = { gm_energie = 40 }
+			annex_country = { target = FROM transfer_troops = no }
+		}
+
+		ai_will_do = { base = 50 }
+	}
+}

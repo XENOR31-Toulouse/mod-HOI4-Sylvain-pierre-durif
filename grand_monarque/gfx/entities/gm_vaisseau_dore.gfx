@@ -1,0 +1,6 @@
+objectTypes = {
+	pdxmesh = {
+		name = "gm_vaisseau_dore_mesh"
+		file = "gfx/models/units/planes/gm_vaisseau_dore.mesh"
+	}
+}

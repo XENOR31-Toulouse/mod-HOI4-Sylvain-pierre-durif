@@ -1,0 +1,314 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_gm_agartha"
+		texturefile = "gfx/interface/goals/gm_agartha.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_aldebaran"
+		texturefile = "gfx/interface/goals/gm_aldebaran.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_ambassadeurs_lumiere"
+		texturefile = "gfx/interface/goals/gm_ambassadeurs_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_anges_parachutistes"
+		texturefile = "gfx/interface/goals/gm_anges_parachutistes.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_armee_de_la_paix"
+		texturefile = "gfx/interface/goals/gm_armee_de_la_paix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_artillerie_celeste"
+		texturefile = "gfx/interface/goals/gm_artillerie_celeste.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_bases_aeriennes"
+		texturefile = "gfx/interface/goals/gm_bases_aeriennes.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_benelux_lumiere"
+		texturefile = "gfx/interface/goals/gm_benelux_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_bombardiers_justice"
+		texturefile = "gfx/interface/goals/gm_bombardiers_justice.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_cap_aldebaran"
+		texturefile = "gfx/interface/goals/gm_cap_aldebaran.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_chantiers_navals"
+		texturefile = "gfx/interface/goals/gm_chantiers_navals.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_chars_lumiere"
+		texturefile = "gfx/interface/goals/gm_chars_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_chasseurs_celestes"
+		texturefile = "gfx/interface/goals/gm_chasseurs_celestes.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_choix_du_regime"
+		texturefile = "gfx/interface/goals/gm_choix_du_regime.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_cinquante_engagements"
+		texturefile = "gfx/interface/goals/gm_cinquante_engagements.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_cite_de_lumiere"
+		texturefile = "gfx/interface/goals/gm_cite_de_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_commerce_equitable"
+		texturefile = "gfx/interface/goals/gm_commerce_equitable.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_conference_paix"
+		texturefile = "gfx/interface/goals/gm_conference_paix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_conscription_sacree"
+		texturefile = "gfx/interface/goals/gm_conscription_sacree.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_conseil_des_sages"
+		texturefile = "gfx/interface/goals/gm_conseil_des_sages.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_cour_de_lumiere"
+		texturefile = "gfx/interface/goals/gm_cour_de_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_croisade_paix"
+		texturefile = "gfx/interface/goals/gm_croisade_paix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_cuirasses_lumiere"
+		texturefile = "gfx/interface/goals/gm_cuirasses_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_deesse_quatre_doigts"
+		texturefile = "gfx/interface/goals/gm_deesse_quatre_doigts.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_dernier_pape"
+		texturefile = "gfx/interface/goals/gm_dernier_pape.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_divisions_elite"
+		texturefile = "gfx/interface/goals/gm_divisions_elite.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_droit_divin"
+		texturefile = "gfx/interface/goals/gm_droit_divin.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_ecole_guerre"
+		texturefile = "gfx/interface/goals/gm_ecole_guerre.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_economie_de_lumiere"
+		texturefile = "gfx/interface/goals/gm_economie_de_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_elvita"
+		texturefile = "gfx/interface/goals/gm_elvita.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_escadre_anges"
+		texturefile = "gfx/interface/goals/gm_escadre_anges.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_etat_major"
+		texturefile = "gfx/interface/goals/gm_etat_major.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_flotte_paix"
+		texturefile = "gfx/interface/goals/gm_flotte_paix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_flute_de_pan"
+		texturefile = "gfx/interface/goals/gm_flute_de_pan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_fusiliers_marins"
+		texturefile = "gfx/interface/goals/gm_fusiliers_marins.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_fusils_benits"
+		texturefile = "gfx/interface/goals/gm_fusils_benits.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_garanties_paix"
+		texturefile = "gfx/interface/goals/gm_garanties_paix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_garde_monarque"
+		texturefile = "gfx/interface/goals/gm_garde_monarque.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_gouvernement_planetaire"
+		texturefile = "gfx/interface/goals/gm_gouvernement_planetaire.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_grande_armee"
+		texturefile = "gfx/interface/goals/gm_grande_armee.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_haute_administration"
+		texturefile = "gfx/interface/goals/gm_haute_administration.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_hommes_verts"
+		texturefile = "gfx/interface/goals/gm_hommes_verts.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_jets_cosmiques"
+		texturefile = "gfx/interface/goals/gm_jets_cosmiques.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_ligne_paix"
+		texturefile = "gfx/interface/goals/gm_ligne_paix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_maitre_oceans"
+		texturefile = "gfx/interface/goals/gm_maitre_oceans.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_maitrise_ciel"
+		texturefile = "gfx/interface/goals/gm_maitrise_ciel.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_marche_pacifique"
+		texturefile = "gfx/interface/goals/gm_marche_pacifique.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_merlin"
+		texturefile = "gfx/interface/goals/gm_merlin.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_ministere_paix"
+		texturefile = "gfx/interface/goals/gm_ministere_paix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_mobilisation_economique"
+		texturefile = "gfx/interface/goals/gm_mobilisation_economique.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_mobilisation_sacree"
+		texturefile = "gfx/interface/goals/gm_mobilisation_sacree.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_monarchie_absolue"
+		texturefile = "gfx/interface/goals/gm_monarchie_absolue.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_nostradamus"
+		texturefile = "gfx/interface/goals/gm_nostradamus.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_albion"
+		texturefile = "gfx/interface/goals/gm_paix_albion.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_dans_le_monde"
+		texturefile = "gfx/interface/goals/gm_paix_dans_le_monde.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_mediterranee"
+		texturefile = "gfx/interface/goals/gm_paix_mediterranee.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_nouveau_monde"
+		texturefile = "gfx/interface/goals/gm_paix_nouveau_monde.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_ours_rouge"
+		texturefile = "gfx/interface/goals/gm_paix_ours_rouge.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_soleil_levant"
+		texturefile = "gfx/interface/goals/gm_paix_soleil_levant.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_universelle"
+		texturefile = "gfx/interface/goals/gm_paix_universelle.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_paix_voisins"
+		texturefile = "gfx/interface/goals/gm_paix_voisins.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_porte_avions"
+		texturefile = "gfx/interface/goals/gm_porte_avions.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_protectorats_lumiere"
+		texturefile = "gfx/interface/goals/gm_protectorats_lumiere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_queyras"
+		texturefile = "gfx/interface/goals/gm_queyras.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_radar_divin"
+		texturefile = "gfx/interface/goals/gm_radar_divin.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_referendum_cosmique"
+		texturefile = "gfx/interface/goals/gm_referendum_cosmique.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_republique_cosmique"
+		texturefile = "gfx/interface/goals/gm_republique_cosmique.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_revelation"
+		texturefile = "gfx/interface/goals/gm_revelation.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_rompre_allies"
+		texturefile = "gfx/interface/goals/gm_rompre_allies.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_sacre"
+		texturefile = "gfx/interface/goals/gm_sacre.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_societe_elvita"
+		texturefile = "gfx/interface/goals/gm_societe_elvita.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_sous_marins"
+		texturefile = "gfx/interface/goals/gm_sous_marins.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_telepathie"
+		texturefile = "gfx/interface/goals/gm_telepathie.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_toubab_dialaw"
+		texturefile = "gfx/interface/goals/gm_toubab_dialaw.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_vaisseaux_dores"
+		texturefile = "gfx/interface/goals/gm_vaisseaux_dores.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_vierge_serres"
+		texturefile = "gfx/interface/goals/gm_vierge_serres.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_villeneuve_esclapon"
+		texturefile = "gfx/interface/goals/gm_villeneuve_esclapon.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_gm_zero_parrainage"
+		texturefile = "gfx/interface/goals/gm_zero_parrainage.dds"
+	}
+}

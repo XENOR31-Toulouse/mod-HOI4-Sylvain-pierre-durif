@@ -1,0 +1,15 @@
+io_pdx_mesh 0.91 (PDX Blender Tools, ross-g, licence GPL-3.0, https://github.com/ross-g/io_pdx_mesh)
+Copie locale utilisée par export_vaisseau.py et verif_import.py, sans l'installer dans Blender.
+
+Corrections faites pour Blender 5.3 :
+- __init__.py : "from imp import reload" remplacé par "from importlib import reload" (imp n'existe plus depuis Python 3.12).
+- updater.py : la vérification de mise à jour sur GitHub est désactivée (retour immédiat dans refresh).
+- pdx_blender/blender_import_export.py : "shadow_method" n'est réglé que s'il existe encore (supprimé dans Blender 4.2+).
+
+Chaîne complète du vaisseau doré :
+  blender --background --factory-startup --python vaisseau_dore.py -- work          (modèle + rendus d'icônes)
+  python finish_vaisseau.py work <mod>                                              (icônes DDS)
+  blender --background --factory-startup --python export_vaisseau.py -- work <mod>  (UV, cuisson, .mesh)
+  python textures_vaisseau.py work <mod>                                            (textures DDS)
+  blender --background --factory-startup --python verif_import.py -- <mod>/gfx/models/units/planes/gm_vaisseau_dore.mesh work/verif_jeu.png
+- pdx_blender/blender_import_export.py : bpy.ops.object.join(ctx) remplacé par bpy.context.temp_override (Blender 4+), pour importer les modèles à plusieurs matériaux (chars).

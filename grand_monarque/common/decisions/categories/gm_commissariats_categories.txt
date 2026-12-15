@@ -1,0 +1,6 @@
+gm_commissariats_cosmiques = {
+	icon = generic_formable_nations
+	priority = 8
+	allowed = { original_tag = FRA }
+	visible = { has_country_flag = gm_croisade_lancee }
+}

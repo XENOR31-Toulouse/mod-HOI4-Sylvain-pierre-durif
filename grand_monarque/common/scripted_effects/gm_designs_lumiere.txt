@@ -1,0 +1,1614 @@
+# Designs « de Lumière » : copies des designs français du jeu de base (HOI4 1.20) avec les modèles 3D et
+# les icônes du Grand Monarque. Généré par sources_icones/3d/unites/gen_designs.py, ne pas modifier à la main.
+# Un design dont la technologie n'est pas encore connue est créé automatiquement quand elle est recherchée.
+gm_creer_designs_lumiere = {
+	if = {
+		limit = {
+			AND = {
+				not = {
+					has_dlc = "Man the Guns"
+				}
+			}
+		}
+		create_equipment_variant = {
+			name = "Bretagne Class de Lumière"
+			type = battleship_1
+			upgrades = {
+				ship_reliability_upgrade = 1
+				ship_armor_upgrade = 1
+				ship_gun_upgrade = 1
+			}
+			model = "gm_cuirasse_1_entity"
+			icon = "GFX_gm_cuirasse_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "D.510 de Lumière"
+			type = small_plane_airframe_0
+			modules = {
+				fixed_main_weapon_slot = light_mg_2x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_1x
+				engine_type_slot = engine_2_1x
+				special_type_slot_1 = empty
+			}
+			model = "gm_chasseur_0_entity"
+			icon = "GFX_gm_chasseur_0_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Latécoère 296 de Lumière"
+			type = small_plane_naval_bomber_airframe_0
+			modules = {
+				fixed_main_weapon_slot = torpedo_mounting
+				engine_type_slot = engine_1_1x
+				special_type_slot_1 = floats
+			}
+			model = "gm_chasseur_0_entity"
+			icon = "GFX_gm_chasseur_0_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Amiot 143 de Lumière"
+			type = medium_plane_airframe_0
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = bomb_locks
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_bombardier_0_entity"
+			icon = "GFX_gm_bombardier_0_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "F.222 de Lumière"
+			type = large_plane_airframe_0
+			modules = {
+				fixed_main_weapon_slot = large_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_4x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_bombardier_lourd_0_entity"
+			icon = "GFX_gm_bombardier_lourd_0_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "H-35 de Lumière"
+			type = light_tank_chassis_1
+			design_team = mio:FRA_hotchkiss_organization
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_cannon
+				turret_type_slot = tank_light_one_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_cast_armor
+				engine_type_slot = tank_gasoline_engine
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 2
+				tank_nsb_armor_upgrade = 4
+			}
+			model = "gm_char_leger_1_entity"
+			icon = "GFX_gm_char_leger_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char B1 de Lumière"
+			type = heavy_tank_chassis_1
+			design_team = mio:FRA_renault_organization
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_howitzer
+				turret_type_slot = tank_heavy_fixed_superstructure_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_riveted_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = secondary_turret_small_cannon
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 6
+				tank_nsb_armor_upgrade = 4
+			}
+			model = "gm_char_lourd_1_entity"
+			icon = "GFX_gm_char_lourd_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "SOMUA S35 de Lumière"
+			type = medium_tank_chassis_0
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_cannon_2
+				turret_type_slot = tank_medium_one_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_welded_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 4
+				tank_nsb_armor_upgrade = 5
+			}
+			model = "gm_char_moyen_0_entity"
+			icon = "GFX_gm_char_moyen_0_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Émile Bertin Class de Lumière"
+			type = ship_hull_cruiser_1
+			name_group = FRA_CL_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = cruiser_ship_engine_2
+				fixed_ship_armor_slot = empty
+				mid_1_custom_slot = ship_anti_air_1
+				mid_2_custom_slot = ship_light_medium_battery_2
+				rear_1_custom_slot = ship_mine_layer_1
+			}
+			model = "gm_croiseur_1_entity"
+			icon = "GFX_gm_croiseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "La Galissonnière Class de Lumière"
+			type = ship_hull_cruiser_1
+			name_group = FRA_CL_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = cruiser_ship_engine_2
+				fixed_ship_armor_slot = ship_armor_cruiser_1
+				mid_1_custom_slot = ship_anti_air_1
+				mid_2_custom_slot = ship_light_medium_battery_2
+				rear_1_custom_slot = ship_airplane_launcher_1
+			}
+			model = "gm_croiseur_1_entity"
+			icon = "GFX_gm_croiseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Algérie Class de Lumière"
+			type = ship_hull_cruiser_1
+			name_group = FRA_CA_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_medium_battery_1
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = cruiser_ship_engine_2
+				fixed_ship_armor_slot = ship_armor_cruiser_1
+				mid_1_custom_slot = ship_medium_battery_1
+				mid_2_custom_slot = ship_anti_air_1
+				rear_1_custom_slot = ship_airplane_launcher_1
+			}
+			model = "gm_croiseur_1_entity"
+			icon = "GFX_gm_croiseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bretagne Class de Lumière"
+			type = ship_hull_heavy_1
+			name_group = FRA_BB_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_heavy_battery_1
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = heavy_ship_engine_1
+				fixed_ship_secondaries_slot = ship_secondaries_1
+				fixed_ship_armor_slot = ship_armor_bb_1
+				front_1_custom_slot = ship_heavy_battery_1
+				mid_1_custom_slot = ship_secondaries_1
+				mid_2_custom_slot = ship_anti_air_1
+				rear_1_custom_slot = empty
+			}
+			model = "gm_cuirasse_1_entity"
+			icon = "GFX_gm_cuirasse_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Dunkerque Class de Lumière"
+			type = ship_hull_heavy_2
+			name_group = FRA_BC_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_heavy_battery_1
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = heavy_ship_engine_2
+				fixed_ship_secondaries_slot = ship_secondaries_1
+				fixed_ship_armor_slot = ship_armor_bc_2
+				front_1_custom_slot = ship_heavy_battery_1
+				mid_1_custom_slot = ship_secondaries_1
+				mid_2_custom_slot = ship_anti_air_1
+				rear_1_custom_slot = ship_airplane_launcher_1
+			}
+			model = "gm_cuirasse_2_entity"
+			icon = "GFX_gm_cuirasse_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Richelieu Class de Lumière"
+			type = ship_hull_heavy_2
+			name_group = FRA_BB_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_heavy_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = heavy_ship_engine_2
+				fixed_ship_secondaries_slot = ship_secondaries_2
+				fixed_ship_armor_slot = ship_armor_bc_2
+				front_1_custom_slot = ship_heavy_battery_2
+				mid_1_custom_slot = ship_secondaries_2
+				mid_2_custom_slot = ship_anti_air_1
+				rear_1_custom_slot = ship_airplane_launcher_1
+			}
+			model = "gm_cuirasse_2_entity"
+			icon = "GFX_gm_cuirasse_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Béarn Class de Lumière"
+			type = ship_hull_carrier_conversion_bb
+			name_group = FRA_CV_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = heavy_ship_engine_1
+				fixed_ship_secondaries_slot = ship_secondaries_1
+				mid_1_custom_slot = empty
+			}
+			model = "gm_porte_avions_1_entity"
+			icon = "GFX_gm_porte_avions_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "M.S. 406 de Lumière"
+			type = small_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = light_mg_2x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_1x
+				engine_type_slot = engine_1_1x
+				special_type_slot_1 = empty
+			}
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "M.B. 152 de Lumière"
+			type = small_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = light_mg_2x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+				engine_type_slot = engine_2_1x
+				special_type_slot_1 = empty
+			}
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "M.B. 210 de Lumière"
+			type = medium_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_bombardier_1_entity"
+			icon = "GFX_gm_bombardier_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "LeO 451 de Lumière"
+			type = medium_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+				special_type_slot_2 = cannon_defense_turret
+			}
+			model = "gm_bombardier_2_entity"
+			icon = "GFX_gm_bombardier_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Br. 693 de Lumière"
+			type = small_plane_cas_airframe_2
+			modules = {
+				fixed_main_weapon_slot = small_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_1x
+				fixed_auxiliary_weapon_slot_2 = light_mg_2x
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+				special_type_slot_2 = armor_plate_small
+			}
+			model = "gm_chasseur_2_entity"
+			icon = "GFX_gm_chasseur_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "LN.40 de Lumière"
+			type = cv_small_plane_cas_airframe_1
+			modules = {
+				fixed_main_weapon_slot = bomb_locks
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_1x
+				engine_type_slot = engine_2_1x
+				special_type_slot_1 = dive_brakes_small
+			}
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Potez 631 de Lumière"
+			type = small_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = light_mg_4x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Joffre Class de Lumière"
+			type = ship_hull_carrier_1
+			name_group = FRA_CV_HISTORICAL
+			parent_version = 0
+			modules = {
+				fixed_ship_deck_slot_1 = ship_deck_space
+				fixed_ship_deck_slot_2 = ship_deck_space
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = carrier_ship_engine_2
+				fixed_ship_secondaries_slot = dp_ship_secondaries_3
+				front_1_custom_slot = empty
+			}
+			model = "gm_porte_avions_1_entity"
+			icon = "GFX_gm_porte_avions_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char B1bis de Lumière"
+			type = heavy_tank_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_howitzer
+				turret_type_slot = tank_heavy_fixed_superstructure_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_riveted_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = secondary_turret_small_cannon
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 6
+				tank_nsb_armor_upgrade = 6
+			}
+			model = "gm_char_lourd_1_entity"
+			icon = "GFX_gm_char_lourd_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "FCM 36 de Lumière"
+			type = light_tank_chassis_2
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_cannon
+				turret_type_slot = tank_light_one_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_welded_armor
+				engine_type_slot = tank_diesel_engine
+				special_type_slot_1 = sloped_armor
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 2
+				tank_nsb_armor_upgrade = 4
+			}
+			model = "gm_char_leger_2_entity"
+			icon = "GFX_gm_char_leger_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "AMC 35 de Lumière"
+			type = medium_tank_chassis_1
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_cannon_2
+				turret_type_slot = tank_medium_two_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_welded_armor
+				engine_type_slot = tank_gasoline_engine
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 4
+				tank_nsb_armor_upgrade = 3
+			}
+			model = "gm_char_moyen_1_entity"
+			icon = "GFX_gm_char_moyen_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char léger de Lumière III"
+			type = light_tank_chassis_3
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_cannon
+				turret_type_slot = tank_light_one_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_welded_armor
+				engine_type_slot = tank_diesel_engine
+				special_type_slot_1 = sloped_armor
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 2
+				tank_nsb_armor_upgrade = 4
+			}
+			model = "gm_char_leger_3_entity"
+			icon = "GFX_gm_char_leger_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char moyen de Lumière II"
+			type = medium_tank_chassis_2
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_cannon_2
+				turret_type_slot = tank_medium_two_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_welded_armor
+				engine_type_slot = tank_gasoline_engine
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 4
+				tank_nsb_armor_upgrade = 3
+			}
+			model = "gm_char_moyen_2_entity"
+			icon = "GFX_gm_char_moyen_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char moyen de Lumière III"
+			type = medium_tank_chassis_3
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_small_cannon_2
+				turret_type_slot = tank_medium_two_man_tank_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_welded_armor
+				engine_type_slot = tank_gasoline_engine
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 4
+				tank_nsb_armor_upgrade = 3
+			}
+			model = "gm_char_moyen_3_entity"
+			icon = "GFX_gm_char_moyen_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char lourd de Lumière II"
+			type = heavy_tank_chassis_2
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_howitzer
+				turret_type_slot = tank_heavy_fixed_superstructure_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_riveted_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = secondary_turret_small_cannon
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 6
+				tank_nsb_armor_upgrade = 6
+			}
+			model = "gm_char_lourd_2_entity"
+			icon = "GFX_gm_char_lourd_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char lourd de Lumière III"
+			type = heavy_tank_chassis_3
+			parent_version = 0
+			modules = {
+				main_armament_slot = tank_medium_howitzer
+				turret_type_slot = tank_heavy_fixed_superstructure_turret
+				suspension_type_slot = tank_bogie_suspension
+				armor_type_slot = tank_riveted_armor
+				engine_type_slot = tank_gasoline_engine
+				special_type_slot_1 = tank_radio_1
+				special_type_slot_2 = secondary_turret_small_cannon
+			}
+			upgrades = {
+				tank_nsb_engine_upgrade = 6
+				tank_nsb_armor_upgrade = 6
+			}
+			model = "gm_char_lourd_3_entity"
+			icon = "GFX_gm_char_lourd_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste II"
+			type = small_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = light_mg_4x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_chasseur_2_entity"
+			icon = "GFX_gm_chasseur_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste III"
+			type = small_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = light_mg_4x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_chasseur_3_entity"
+			icon = "GFX_gm_chasseur_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier de la Justice III"
+			type = medium_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = lmg_defense_turret
+				special_type_slot_2 = cannon_defense_turret
+			}
+			model = "gm_bombardier_3_entity"
+			icon = "GFX_gm_bombardier_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier lourd de la Justice I"
+			type = large_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = large_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_4x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_bombardier_lourd_1_entity"
+			icon = "GFX_gm_bombardier_lourd_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier lourd de la Justice II"
+			type = large_plane_airframe_2
+			modules = {
+				fixed_main_weapon_slot = large_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_4x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_bombardier_lourd_2_entity"
+			icon = "GFX_gm_bombardier_lourd_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			AND = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier lourd de la Justice III"
+			type = large_plane_airframe_3
+			modules = {
+				fixed_main_weapon_slot = large_bomb_bay
+				fixed_auxiliary_weapon_slot_1 = empty
+				engine_type_slot = engine_2_4x
+				special_type_slot_1 = lmg_defense_turret
+			}
+			model = "gm_bombardier_lourd_3_entity"
+			icon = "GFX_gm_bombardier_lourd_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char léger de Lumière I"
+			type = light_tank_equipment_1
+			model = "gm_char_leger_1_entity"
+			icon = "GFX_gm_char_leger_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char léger de Lumière II"
+			type = light_tank_equipment_2
+			model = "gm_char_leger_2_entity"
+			icon = "GFX_gm_char_leger_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char léger de Lumière III"
+			type = light_tank_equipment_3
+			model = "gm_char_leger_3_entity"
+			icon = "GFX_gm_char_leger_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char moyen de Lumière I"
+			type = medium_tank_equipment_1
+			model = "gm_char_moyen_1_entity"
+			icon = "GFX_gm_char_moyen_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char moyen de Lumière II"
+			type = medium_tank_equipment_2
+			model = "gm_char_moyen_2_entity"
+			icon = "GFX_gm_char_moyen_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char moyen de Lumière III"
+			type = medium_tank_equipment_3
+			model = "gm_char_moyen_3_entity"
+			icon = "GFX_gm_char_moyen_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char lourd de Lumière I"
+			type = heavy_tank_equipment_1
+			model = "gm_char_lourd_1_entity"
+			icon = "GFX_gm_char_lourd_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char lourd de Lumière II"
+			type = heavy_tank_equipment_2
+			model = "gm_char_lourd_2_entity"
+			icon = "GFX_gm_char_lourd_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char lourd de Lumière III"
+			type = heavy_tank_equipment_3
+			model = "gm_char_lourd_3_entity"
+			icon = "GFX_gm_char_lourd_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char de Lumière moderne I"
+			type = modern_tank_equipment_1
+			model = "gm_char_moyen_4_entity"
+			icon = "GFX_gm_char_moyen_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+		create_equipment_variant = {
+			name = "Char super-lourd de Lumière I"
+			type = super_heavy_tank_equipment_1
+			model = "gm_char_lourd_4_entity"
+			icon = "GFX_gm_char_lourd_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste"
+			type = fighter_equipment_0
+			model = "gm_chasseur_0_entity"
+			icon = "GFX_gm_chasseur_0_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste I"
+			type = fighter_equipment_1
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste II"
+			type = fighter_equipment_2
+			model = "gm_chasseur_2_entity"
+			icon = "GFX_gm_chasseur_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste III"
+			type = fighter_equipment_3
+			model = "gm_chasseur_3_entity"
+			icon = "GFX_gm_chasseur_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur lourd Céleste I"
+			type = heavy_fighter_equipment_1
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur lourd Céleste II"
+			type = heavy_fighter_equipment_2
+			model = "gm_chasseur_2_entity"
+			icon = "GFX_gm_chasseur_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur lourd Céleste III"
+			type = heavy_fighter_equipment_3
+			model = "gm_chasseur_3_entity"
+			icon = "GFX_gm_chasseur_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Ange d'appui I"
+			type = CAS_equipment_1
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Ange d'appui II"
+			type = CAS_equipment_2
+			model = "gm_chasseur_2_entity"
+			icon = "GFX_gm_chasseur_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Ange d'appui III"
+			type = CAS_equipment_3
+			model = "gm_chasseur_3_entity"
+			icon = "GFX_gm_chasseur_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier naval de Lumière I"
+			type = nav_bomber_equipment_1
+			model = "gm_chasseur_1_entity"
+			icon = "GFX_gm_chasseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier naval de Lumière II"
+			type = nav_bomber_equipment_2
+			model = "gm_chasseur_2_entity"
+			icon = "GFX_gm_chasseur_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier naval de Lumière III"
+			type = nav_bomber_equipment_3
+			model = "gm_chasseur_3_entity"
+			icon = "GFX_gm_chasseur_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier de la Justice"
+			type = tac_bomber_equipment_0
+			model = "gm_bombardier_0_entity"
+			icon = "GFX_gm_bombardier_0_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier de la Justice I"
+			type = tac_bomber_equipment_1
+			model = "gm_bombardier_1_entity"
+			icon = "GFX_gm_bombardier_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier de la Justice II"
+			type = tac_bomber_equipment_2
+			model = "gm_bombardier_2_entity"
+			icon = "GFX_gm_bombardier_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier de la Justice III"
+			type = tac_bomber_equipment_3
+			model = "gm_bombardier_3_entity"
+			icon = "GFX_gm_bombardier_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier lourd de la Justice I"
+			type = strat_bomber_equipment_1
+			model = "gm_bombardier_lourd_1_entity"
+			icon = "GFX_gm_bombardier_lourd_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier lourd de la Justice II"
+			type = strat_bomber_equipment_2
+			model = "gm_bombardier_lourd_2_entity"
+			icon = "GFX_gm_bombardier_lourd_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier lourd de la Justice III"
+			type = strat_bomber_equipment_3
+			model = "gm_bombardier_lourd_3_entity"
+			icon = "GFX_gm_bombardier_lourd_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste à réaction I"
+			type = jet_fighter_equipment_1
+			model = "gm_chasseur_4_entity"
+			icon = "GFX_gm_chasseur_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Chasseur Céleste à réaction II"
+			type = jet_fighter_equipment_2
+			model = "gm_chasseur_4_entity"
+			icon = "GFX_gm_chasseur_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier de la Justice à réaction I"
+			type = jet_tac_bomber_equipment_1
+			model = "gm_bombardier_4_entity"
+			icon = "GFX_gm_bombardier_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier de la Justice à réaction II"
+			type = jet_tac_bomber_equipment_2
+			model = "gm_bombardier_4_entity"
+			icon = "GFX_gm_bombardier_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "By Blood Alone"
+			}
+		}
+		create_equipment_variant = {
+			name = "Bombardier lourd de la Justice à réaction I"
+			type = jet_strat_bomber_equipment_1
+			model = "gm_bombardier_lourd_4_entity"
+			icon = "GFX_gm_bombardier_lourd_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Cuirassé de Lumière I"
+			type = battleship_1
+			model = "gm_cuirasse_1_entity"
+			icon = "GFX_gm_cuirasse_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Cuirassé de Lumière II"
+			type = battleship_2
+			model = "gm_cuirasse_2_entity"
+			icon = "GFX_gm_cuirasse_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Cuirassé de Lumière III"
+			type = battleship_3
+			model = "gm_cuirasse_3_entity"
+			icon = "GFX_gm_cuirasse_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Cuirassé de Lumière IV"
+			type = battleship_4
+			model = "gm_cuirasse_4_entity"
+			icon = "GFX_gm_cuirasse_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Croiseur de Lumière I"
+			type = heavy_cruiser_1
+			model = "gm_croiseur_1_entity"
+			icon = "GFX_gm_croiseur_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Croiseur de Lumière II"
+			type = heavy_cruiser_2
+			model = "gm_croiseur_2_entity"
+			icon = "GFX_gm_croiseur_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Croiseur de Lumière III"
+			type = heavy_cruiser_3
+			model = "gm_croiseur_3_entity"
+			icon = "GFX_gm_croiseur_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Croiseur de Lumière IV"
+			type = heavy_cruiser_4
+			model = "gm_croiseur_4_entity"
+			icon = "GFX_gm_croiseur_4_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Porte-avions cosmique I"
+			type = carrier_1
+			model = "gm_porte_avions_1_entity"
+			icon = "GFX_gm_porte_avions_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Porte-avions cosmique II"
+			type = carrier_2
+			model = "gm_porte_avions_1_entity"
+			icon = "GFX_gm_porte_avions_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Porte-avions cosmique III"
+			type = carrier_3
+			model = "gm_porte_avions_2_entity"
+			icon = "GFX_gm_porte_avions_2_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Porte-avions cosmique IV"
+			type = carrier_4
+			model = "gm_porte_avions_3_entity"
+			icon = "GFX_gm_porte_avions_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Cuirassé super-lourd de Lumière I"
+			type = SH_battleship_1
+			model = "gm_cuirasse_5_entity"
+			icon = "GFX_gm_cuirasse_5_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Cuirassé super-lourd de Lumière II"
+			type = SH_battleship_2
+			model = "gm_cuirasse_5_entity"
+			icon = "GFX_gm_cuirasse_5_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Croiseur de bataille de Lumière I"
+			type = battle_cruiser_1
+			model = "gm_cuirasse_1_entity"
+			icon = "GFX_gm_cuirasse_1_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		create_equipment_variant = {
+			name = "Croiseur de bataille de Lumière II"
+			type = battle_cruiser_2
+			model = "gm_cuirasse_3_entity"
+			icon = "GFX_gm_cuirasse_3_medium"
+			mark_older_equipment_obsolete = yes
+		}
+	}
+}

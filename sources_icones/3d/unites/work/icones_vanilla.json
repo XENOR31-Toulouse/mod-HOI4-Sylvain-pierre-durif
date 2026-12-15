@@ -1,0 +1,80 @@
+{
+ "gm_cuirasse": [
+  "gfx/interface/technologies/FRA_advanced_battleship.dds",
+  "gfx/interface/technologies/FRA_basic_battleship.dds",
+  "gfx/interface/technologies/FRA_improved_battleship.dds"
+ ],
+ "gm_croiseur": [
+  "gfx/interface/technologies/FRA_advanced_heavy_cruiser.dds",
+  "gfx/interface/technologies/FRA_basic_heavy_cruiser.dds",
+  "gfx/interface/technologies/FRA_improved_heavy_cruiser.dds"
+ ],
+ "gm_bombardier": [
+  "gfx/interface/technologies/FRA_early_bomber.dds",
+  "gfx/interface/technologies/FRA_medium_jet_plane.dds",
+  "gfx/interface/technologies/FRA_medium_plane_1.dds",
+  "gfx/interface/technologies/FRA_tactical_bomber1.dds",
+  "gfx/interface/technologies/FRA_tactical_bomber2.dds",
+  "gfx/interface/technologies/FRA_tactical_bomber3.dds"
+ ],
+ "gm_bombardier_lourd": [
+  "gfx/interface/technologies/FRA_heavy_plane_1.dds",
+  "gfx/interface/technologies/FRA_heavy_plane_2.dds",
+  "gfx/interface/technologies/FRA_heavy_plane_3.dds",
+  "gfx/interface/technologies/FRA_strategic_bomber1.dds",
+  "gfx/interface/technologies/FRA_strategic_bomber2.dds",
+  "gfx/interface/technologies/FRA_strategic_bomber3.dds"
+ ],
+ "gm_chasseur": [
+  "gfx/interface/technologies/FRA_CAS1.dds",
+  "gfx/interface/technologies/FRA_CAS2.dds",
+  "gfx/interface/technologies/FRA_CAS3.dds",
+  "gfx/interface/technologies/FRA_early_fighter.dds",
+  "gfx/interface/technologies/FRA_fighter1.dds",
+  "gfx/interface/technologies/FRA_fighter2.dds",
+  "gfx/interface/technologies/FRA_fighter3.dds",
+  "gfx/interface/technologies/FRA_heavy_fighter1.dds",
+  "gfx/interface/technologies/FRA_heavy_fighter2.dds",
+  "gfx/interface/technologies/FRA_heavy_fighter3.dds",
+  "gfx/interface/technologies/FRA_light_jet_plane.dds",
+  "gfx/interface/technologies/FRA_light_plane_1.dds",
+  "gfx/interface/technologies/FRA_light_plane_2.dds",
+  "gfx/interface/technologies/FRA_naval_bomber1.dds",
+  "gfx/interface/technologies/FRA_naval_bomber2.dds",
+  "gfx/interface/technologies/FRA_naval_bomber3.dds"
+ ],
+ "gm_canon_celeste": [
+  "gfx/interface/technologies/Art_1_allies.dds",
+  "gfx/interface/technologies/Art_2_allies.dds",
+  "gfx/interface/technologies/Art_3_allies.dds",
+  "gfx/interface/technologies/Rocket_Art_2_allies.dds"
+ ],
+ "gm_char_leger": [
+  "gfx/interface/technologies/FRA_adv_light_tank.dds",
+  "gfx/interface/technologies/FRA_basic_light_tank.dds",
+  "gfx/interface/technologies/FRA_imp_light_tank.dds",
+  "gfx/interface/technologies/FRA_light_tank_chassis_1.dds",
+  "gfx/interface/technologies/FRA_light_tank_chassis_2.dds",
+  "gfx/interface/technologies/FRA_light_tank_chassis_3.dds"
+ ],
+ "gm_char_moyen": [
+  "gfx/interface/technologies/FRA_adv_main_tank.dds",
+  "gfx/interface/technologies/FRA_basic_main_tank.dds",
+  "gfx/interface/technologies/FRA_imp_main_tank.dds",
+  "gfx/interface/technologies/FRA_main_battle_tank.dds",
+  "gfx/interface/technologies/FRA_medium_tank_chassis_1.dds",
+  "gfx/interface/technologies/FRA_medium_tank_chassis_2.dds",
+  "gfx/interface/technologies/FRA_medium_tank_chassis_3.dds",
+  "gfx/interface/technologies/FRA_modern_tank_chassis.dds"
+ ],
+ "gm_char_lourd": [
+  "gfx/interface/technologies/FRA_adv_heavy_tank.dds",
+  "gfx/interface/technologies/FRA_basic_heavy_tank.dds",
+  "gfx/interface/technologies/FRA_heavy_tank_chassis_1.dds",
+  "gfx/interface/technologies/FRA_heavy_tank_chassis_2.dds",
+  "gfx/interface/technologies/FRA_heavy_tank_chassis_3.dds",
+  "gfx/interface/technologies/FRA_imp_heavy_tank.dds",
+  "gfx/interface/technologies/FRA_super_heavy_tank_chassis.dds",
+  "gfx/interface/technologies/FRA_superheavy_tank.dds"
+ ]
+}

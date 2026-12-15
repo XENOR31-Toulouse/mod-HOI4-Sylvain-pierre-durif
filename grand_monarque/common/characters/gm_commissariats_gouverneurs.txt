@@ -1,0 +1,184 @@
+characters = {
+	GMF_gouverneur = {
+		name = GMF_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_3.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMA_gouverneur = {
+		name = GMA_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMC_gouverneur = {
+		name = GMC_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_2.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMD_gouverneur = {
+		name = GMD_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/portrait_europe_generic_4.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GME_gouverneur = {
+		name = GME_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/portrait_europe_generic_5.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMI_gouverneur = {
+		name = GMI_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Asia/Portrait_Asia_Generic_2.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMG_gouverneur = {
+		name = GMG_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SYR/Portrait_Arabia_Generic_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMB_gouverneur = {
+		name = GMB_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/portrait_europe_generic_6.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMJ_gouverneur = {
+		name = GMJ_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Asia/Portrait_Asia_Generic_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMH_gouverneur = {
+		name = GMH_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Africa/Portrait_Africa_Generic_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMK_gouverneur = {
+		name = GMK_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Asia/Portrait_Asia_Generic_3.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GML_gouverneur = {
+		name = GML_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Europe/Portrait_Europe_Generic_2.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GMM_gouverneur = {
+		name = GMM_gouverneur
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/South America/Portrait_South_America_Generic_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { gm_gouverneur_lumiere_trait }
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+}
