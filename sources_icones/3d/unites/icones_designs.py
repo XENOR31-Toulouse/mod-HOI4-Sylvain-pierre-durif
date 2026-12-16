@@ -43,6 +43,15 @@ for uid in IDS:
     out = Image.new("RGBA", van.size, (0, 0, 0, 0))
     out.paste(Image.new("RGBA", van.size, (28, 26, 20, 220)), (0, 0), a)
     out.alpha_composite(layer)
+    if uid.startswith("gm_char_"):
+        # Les gabarits FRA_*_tank_chassis_1 font 173x77, mais les icônes du concepteur de chars font au plus 131x52 :
+        # plus hautes, elles allongent chaque ligne de la liste des châssis et poussent la dernière (lance-flammes) hors du cadre.
+        out = out.crop(out.getbbox())
+        k = min(127 / out.width, 50 / out.height)
+        out = out.resize((round(out.width * k), round(out.height * k)), Image.LANCZOS)
+        cadre = Image.new("RGBA", (131, 52), (0, 0, 0, 0))
+        cadre.alpha_composite(out, ((131 - out.width) // 2, 52 - out.height - 1))
+        out = cadre
     rel = f"{T}gm_lumiere/{uid}.dds"
     out.save(os.path.join(MOD, *rel.split("/")))
     out.save(os.path.join(WORK, f"icone_{uid}.png"))
